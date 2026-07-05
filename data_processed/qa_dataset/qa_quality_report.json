@@ -1,0 +1,11 @@
+{
+  "total": 1000,
+  "dup_questions": 0,
+  "short_answers": 0,
+  "long_answers": 1,
+  "caption_residue": 0,
+  "bad_question_fragments": 3,
+  "answer_starts_bad": 0,
+  "avg_answer_chars": 180.0,
+  "median_answer_chars": 166.0
+}

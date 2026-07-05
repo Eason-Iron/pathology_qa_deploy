@@ -1,0 +1,29 @@
+{
+  "total": 925,
+  "train": 740,
+  "val": 92,
+  "test": 93,
+  "dropped": 75,
+  "duplicate_questions": 0,
+  "short_answers": 0,
+  "pdf_residue_answers": 0,
+  "bad_questions": 0,
+  "medical_consistent_false": 0,
+  "ai_assisted_answer_generation": 925,
+  "avg_answer_chars": 154.5,
+  "question_type_counts": {
+    "临床病理联系": 67,
+    "概念解释": 61,
+    "教材问答": 520,
+    "病理变化描述": 185,
+    "机制分析": 63,
+    "鉴别比较": 29
+  },
+  "drop_reason_counts": {
+    "pdf_residue": 3,
+    "short_answer": 45,
+    "bad_question": 19,
+    "duplicate_question": 10,
+    "medical_inconsistent": 1
+  }
+}

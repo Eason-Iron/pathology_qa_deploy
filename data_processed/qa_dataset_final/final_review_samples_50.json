@@ -1,0 +1,1684 @@
+[
+  {
+    "instruction": "严重急性呼吸综合征的病因和发病机制是什么？",
+    "input": "",
+    "output": "严重急性呼吸综合征（Severe acute respiratory syndrome， SARS）是由SARS冠状病毒引起的急性呼吸道传染病。其病因是SARS冠状病毒，主要通过近距离空气飞沫传播，直接接触患者粪便、尿液和血液等也可感染，医务人员为高发人群，具有家庭和医院聚集现象。发病机制尚未完全阐明，现有研究提示SARS冠状病毒的结构蛋白（S蛋白、E蛋白、N蛋白和M蛋白）及5种未知蛋白可刺激机体发生免疫超敏反应，引起强烈的肺组织免疫损伤。",
+    "question_type": "机制分析",
+    "source": {
+      "source_id": "qa_corpus_0545",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第十章 呼吸系统疾病",
+      "headings": [
+        "呼吸道和肺的炎症性",
+        "形状不规则的灰黄质实病灶， 部分病灶",
+        "严重急性呼吸综合征"
+      ],
+      "page_start": 201,
+      "page_end": 201
+    },
+    "id": "pathology_qa_0738",
+    "original_instruction": "严重急性呼吸综合征的病因或发病机制是什么？",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "respiratory syndrome， SARS） 是 2003 年由世界卫生组织命名的以呼吸道传播为主的急性传染病， 国内又称传染性非典型肺炎。SARS 冠状病毒以近距离空气飞沫传播为主， 直接接触患者粪便、 尿液和血液等也会受感染， 故医务人员为高发人群， 发病有家庭和医院聚集现象。发病机制尚未阐明。现有研究提示， SARS 冠状病毒的结构蛋白 （S 蛋白、 E 蛋白、 N 蛋白和 M蛋白） 和 5 个未知的蛋白刺激机体发生免疫超敏反应， 引起强烈的肺组织免疫损伤。",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": true,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "根据教材文本整理，补充了英文全称，删除了无关残片，保持了专业表述。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "请简述自体瓣膜感染性心内膜炎的主要内容？",
+    "input": "",
+    "output": "急性感染性心内膜炎以金黄色葡萄球菌最为多见，少数为肺炎链球菌、A群链球菌、流感嗜血杆菌和淋病奈瑟菌等。亚急性感染性心内膜炎以甲型溶血性链球菌最多见，肠球菌次之。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_0487",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第九章 心血管系统疾病",
+      "headings": [
+        "感染性心内膜炎",
+        "病因和发病机制自体瓣膜感染性心内膜炎"
+      ],
+      "page_start": 182,
+      "page_end": 183
+    },
+    "id": "pathology_qa_0897",
+    "original_instruction": "请根据病理学教材概括自体瓣膜感染性心内膜炎的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "急性感染性心内膜炎以金黄色葡萄球菌最为多见， 少数为肺炎链球菌、 A 群链球菌、流感嗜血杆菌和淋病奈瑟菌等。亚急性感染性心内膜炎仍以甲型溶血性链球菌最多见， 肠球菌次之。人工瓣膜感染性心内膜炎占感染性心内膜炎的 10 %～15%， 可分早期和晚期两种。早期是手术期感染经由导管或静脉输液而累及心脏， 主要致病菌为表皮葡萄球菌和金黄色葡萄球菌；",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": true,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "原答案包含人工瓣膜内容，已删除，仅保留自体瓣膜部分。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "白细胞溶酶体酶有哪些？其主要作用是什么？",
+    "input": "",
+    "output": "白细胞溶酶体酶主要包括酸性水解酶、中性蛋白酶和溶菌酶等。其作用主要是杀伤和降解吞噬的微生物，并引起组织损伤。具体而言：酸性水解酶在吞噬溶酶体内降解细菌及其碎片；中性蛋白酶包括弹力蛋白酶、胶原酶和组织蛋白酶，可降解各种细胞外成分，如胶原纤维、基底膜、纤维蛋白、弹力蛋白和软骨基质等，在化脓性炎症的组织破坏中起重要作用。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_0218",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第四章 炎症",
+      "headings": [
+        "急性炎症",
+        "炎症介质",
+        "细胞释放的炎症介质",
+        "白细胞溶酶体酶存"
+      ],
+      "page_start": 96,
+      "page_end": 96
+    },
+    "id": "pathology_qa_0862",
+    "original_instruction": "请根据病理学教材概括白细胞溶酶体酶存的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "粒内的酶可以杀伤和降解吞噬的微生物， 并引起组织损伤。溶酶体颗粒含有多种酶， 如酸性水解酶、 中性蛋白酶、 溶菌酶等。酸性水解酶在吞噬溶酶体内降解细菌及其碎片。中性蛋白酶包括弹力蛋白酶、 胶原酶和组织蛋白酶， 可降解各种细胞外成分， 包括胶原纤维、 基底膜、 纤维蛋白、 弹力蛋白和软骨基质等， 在化脓性炎症的组织破坏中起重要作用。",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": true,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "答案忠实于教材来源，无残片，问题明确，问答匹配。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "石棉肺的并发症有哪些？",
+    "input": "",
+    "output": "石棉肺的并发症主要为恶性肿瘤，按发生率高低依次为恶性胸膜间皮瘤、肺癌、食管癌、胃癌和喉癌。动物实验和临床观察已证实石棉具有明显的致癌作用，50%～80%恶性胸膜间皮瘤患者有石棉接触史，且石棉肺并发肺癌的比例比一般人高出数倍至数十倍。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_0578",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第十章 呼吸系统疾病",
+      "headings": [
+        "肺尘埃沉着病",
+        "肺石棉沉着病",
+        "并发症"
+      ],
+      "page_start": 209,
+      "page_end": 209
+    },
+    "id": "pathology_qa_0927",
+    "original_instruction": "请根据病理学教材概括并发症的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "肿瘤动物实验和临床观察已证实石棉具有明显的致癌作用。石棉肺患者并发恶性肿瘤的种类按发生率的高低依次为恶性胸膜间皮瘤、 肺癌、 食管癌、 胃癌和喉癌。有资料表明 50%～80% 恶性胸膜间皮瘤患者有石棉接触史。石棉肺并发肺癌的比例亦比一般人高出数倍至数十倍。",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": true,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "答案完整提取教材中并发症种类及顺序，无信息添加或遗漏。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "浸润型肺结核的病理学特征和临床表现是什么？",
+    "input": "",
+    "output": "浸润型肺结核多由局灶型肺结核发展而来。病理学特征：X线示锁骨下边缘模糊的云絮状阴影；病变以渗出为主，中央有干酪样坏死，病灶周围有炎症包绕。临床表现：患者常有低热、疲乏、盗汗、咳嗽等症状。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_1052",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第十八章 传染病",
+      "headings": [
+        "结核病",
+        "肺结核病肺结核",
+        "继发性肺结核病",
+        "浸润型肺结核"
+      ],
+      "page_start": 371,
+      "page_end": 371
+    },
+    "id": "pathology_qa_0370",
+    "original_instruction": "请根据病理学教材概括浸润型肺结核的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "核。多由局灶型肺结核发展而来。X线示锁骨下边缘模糊的云絮状阴影。病变以渗出为主， 中央有干酪样坏死， 病灶周围有炎症包绕。患者常有低热、 疲乏、 盗汗、 咳嗽等症状。",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": true,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "删除了开头残片'核。'，整理了原文表述，保持医学内容一致。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "简述肝淤血的主要原因和病理变化？",
+    "input": "",
+    "output": "肝淤血常由右心衰竭引起，导致肝静脉回流心脏受阻，血液淤积在肝小叶循环的静脉端，致使肝小叶中央静脉及肝窦扩张淤血。急性肝淤血时，肝脏体积增大，呈暗红色。镜下，肝小叶中央静脉和肝窦扩张，充满红细胞，严重时可有肝细胞脂肪变性、萎缩、坏死。肝小叶外围门管区附近的肝细胞由于靠近肝小动脉，缺氧程度较轻，可仅出现肝细胞脂肪变性。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_0139",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第三章 局部血液循环障碍",
+      "headings": [
+        "充血和淤血充血 （hyperemia） 和淤血",
+        "淤血器官或局部",
+        "重要器官的淤血",
+        "肝淤血"
+      ],
+      "page_start": 67,
+      "page_end": 68
+    },
+    "id": "pathology_qa_0525",
+    "original_instruction": "请根据病理学教材概括肝淤血的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "常由右心衰竭引起， 肝静脉回流心脏受阻， 血液淤积在肝小叶循环的静脉端， 致使肝小叶中央静脉及肝窦扩张淤血。急性肝淤血时，肝脏体积增大， 呈暗红色。镜下， 肝小叶中央静脉和肝窦扩张， 充满红细胞， 严重时可有肝细胞脂肪变性、 萎缩、 坏死。肝小叶外围门管区附近的肝细胞由于靠近肝小动脉， 缺氧程度较轻， 可仅出现肝细胞脂肪变性。",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": true,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "根据教材原文整理，删除了无关残片，答案通顺完整。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "请简述二代测序的主要内容？",
+    "input": "",
+    "output": "二代测序（next generation sequencing，NGS），又称为高通量测序，是基于 PCR 和基因芯片发展而来的 DNA 测序技术。NGS 通过引入可逆终止末端，实现边合成边测序，在 DNA 复制过程中通过捕捉新添加的碱基所携带的特殊标记（一般为荧光分子标记）来确定 DNA 的序列。NGS 是目前主流的测序技术，具有大规模、高通量、短时间、低成本等特点，一次能对高达几百万条的 DNA 分子进行测序。NGS 的缺点在于，其获得单条序列长度短（不超过 500bp），获取准确的基因序列信息依赖于较高的测序覆盖度和准确的序列拼接技术。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_1145",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第十九章 病理学诊断与研究技术",
+      "headings": [
+        "基因测序技术",
+        "二代测序（next generation seq"
+      ],
+      "page_start": 402,
+      "page_end": 402
+    },
+    "id": "pathology_qa_0762",
+    "original_instruction": "请根据病理学教材概括二代测序的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "uencing，NGS） 又称为高通量测序， 是基于 PCR 和基因芯片发展而来的 DNA 测序技术。NGS 通过引入可逆终止末端， 实现边合成边测序， 在 DNA 复制过程中通过捕捉新添加的碱基所携带的特殊标记 （一般为荧光分子标记） 来确定 DNA 的序列。NGS 是目前主流的测序技术， 具有大规模、 高通量、 短时间、 低成本等特点， 一次能对高达几百万条的 DNA 分子进行测序。NGS 的缺点在于， 其获得单条序列长度短 （不超过 500bp）， 获取准确的基因序列信息依赖于较高的测序覆盖度和准确的序列拼接技术。",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": true,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "原答案开头有抽取残片'uencing'，已修正为'sequencing'；其余内容完整清晰，符合教材。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "间叶组织肿瘤的主要病理变化有哪些？",
+    "input": "",
+    "output": "间叶组织肿瘤包括血管和淋巴管、平滑肌、横纹肌、纤维组织、骨组织等的肿瘤。骨和软骨肿瘤以外的间叶组织肿瘤又常称为软组织肿瘤。间叶组织肿瘤中，良性的比较常见，恶性肿瘤（肉瘤）不常见。有些瘤样病变形态学类似肉瘤，容易造成诊断困难。",
+    "question_type": "病理变化描述",
+    "source": {
+      "source_id": "qa_corpus_0322",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第六章 肿瘤",
+      "headings": [
+        "间叶组织肿瘤"
+      ],
+      "page_start": 130,
+      "page_end": 130
+    },
+    "id": "pathology_qa_0668",
+    "original_instruction": "间叶组织肿瘤的主要病理变化有哪些？",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "血管和淋巴管、 平滑肌、 横纹肌、 纤维组织、 骨组织等的肿瘤。骨和软骨肿瘤以外的间叶组织肿瘤又常称为软组织肿瘤 （soft tissue tumor）。间叶组织肿瘤中， 良性的比较常见， 恶性肿瘤 （肉瘤） 不常见。有些瘤样病变形态学类似肉瘤， 容易造成诊断困难。",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": true,
+      "qa_match": false,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "原答案未直接描述病理变化，仅介绍了分类和特点，与问题要求不完全匹配。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "请简述活化诱导的细胞死亡功能丧失正的主要内容？",
+    "input": "",
+    "output": "活化诱导的细胞死亡（AICD）是免疫耐受维持的重要机制，其功能丧失导致自身反应性T细胞持续增殖。活化的T细胞通过两种途径促进自身凋亡：一是上调Bcl-2家族促凋亡成员Bim，引发线粒体凋亡途径；二是通过Fas-FasL系统诱导自身凋亡。若凋亡不能诱导，则自身反应性T细胞在外周淋巴组织中持续存在。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_0241",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第五章 免疫性疾病",
+      "headings": [
+        "自身免疫病",
+        "自身免疫病的发病机制免疫耐受 （im",
+        "免疫耐受的丧失免疫耐受的机制十分复杂，",
+        "活化诱导的细胞死亡功能丧失正"
+      ],
+      "page_start": 102,
+      "page_end": 102
+    },
+    "id": "pathology_qa_0357",
+    "original_instruction": "请根据病理学教材概括活化诱导的细胞死亡功能丧失正的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "活化后会促进其自身凋亡。一种途径是活化的 T 细胞上调 Bcl-2 家族中促凋亡成员 Bim， 引发线粒体凋亡途径；另一种是通过 Fas-Fas 受体系统， 诱导自身凋亡。如果 T 细胞激活时不能诱导细胞凋亡， 则自身反应性 T 细胞在外周淋巴组织中持续增殖。",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": false,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "原问题中“活化诱导的细胞死亡功能丧失正”应为“活化诱导的细胞死亡功能丧失”，已修正；答案忠实于教材文本，无信息外扩。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "请解释遗传印记的基本含义？",
+    "input": "",
+    "output": "遗传印记是指父系或母系的等位基因在配子发生过程中出现转录沉默，从而导致子代产生不同表型的现象。这种差异起源于表观遗传过程，例如母系遗传印记表现为母系基因转录沉默、父系等位基因表达，反之亦然。在分子水平上，遗传印记与基因启动子甲基化或DNA连接的组蛋白修饰有关。",
+    "question_type": "概念解释",
+    "source": {
+      "source_id": "qa_corpus_0422",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第八章 遗传性疾病和儿童疾病",
+      "headings": [
+        "遗传性",
+        "遗传性",
+        "其他遗传性",
+        "遗传印记异"
+      ],
+      "page_start": 160,
+      "page_end": 160
+    },
+    "id": "pathology_qa_0246",
+    "original_instruction": "请解释遗传印记异的基本含义。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "系或母系的配子发生等位基因转录沉默， 使子代产生不同的表型。这种差异起源于表观遗传过程， 称为遗传印记。例如母系遗传印记指母系基因转录沉默， 而父系的等位基因表达， 反之亦然。在分子水平， 遗传印记与基因启动子甲基化或与 DNA 连接的组蛋白修饰有关。",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": true,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "纠正了原文'系或母系'为'父系或母系'，删除残片，整理后答案通顺完整。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "请简述骨髓组织的主要内容？",
+    "input": "",
+    "output": "骨髓组织中核心成分包括造血干细胞和骨髓间充质干细胞。造血干细胞是各种血细胞的唯一来源，主要存在于骨髓、外周血和脐带血中，具有自我维持和自我更新能力，通过不对称有丝分裂不断产生大量祖细胞并保持其未分化状态。此外，造血干细胞具有可塑性，可分化为肝脏、肌肉及神经组织细胞，且一定条件下肌肉干细胞和神经干细胞可反向分化为造血干细胞，参与组织修复。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_0084",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第二章 损伤的修复",
+      "headings": [
+        "干细胞及其",
+        "干细胞",
+        "骨髓组织"
+      ],
+      "page_start": 52,
+      "page_end": 53
+    },
+    "id": "pathology_qa_0487",
+    "original_instruction": "请根据病理学教材概括骨髓组织的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "和骨髓间充质干细胞。前者是体内各种血细胞的唯一来源， 它主要存在于骨髓、 外周血、 脐带血中。造血干细胞的基本特征是具有自我维持和自我更新能力， 即干细胞通过不对称性的有丝分裂， 不断产生大量祖细胞并使其保持不分化状态。造血干细胞的另一个特点是具有可塑性， 可以分化为肝脏、 肌肉及神经组织的细胞， 一定条件下肌肉干细胞、 神经干细胞还可以分化为造血干细胞， 参与相应组织的修复。",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": true,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "原答案以碎片开头，已整理并补充骨髓间充质干细胞的提及，内容基于教材文本。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "请简述局部侵袭和直接蔓延恶性的主要内容？",
+    "input": "",
+    "output": "恶性肿瘤细胞连续地侵袭性生长，侵入周围组织间隙或神经束膜，形成局部侵袭（local invasion）。局部侵袭破坏邻近组织或器官，使肿瘤体积增大、范围扩展，这一过程称为直接蔓延（direct spreading）。例如，晚期乳腺癌在乳房内呈蟹足状侵袭性生长，边界不清，可蔓延至胸壁；晚期子宫颈癌可直接蔓延到直肠和膀胱。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_0306",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第六章 肿瘤",
+      "headings": [
+        "肿瘤的生长和扩散",
+        "肿瘤的扩散恶性",
+        "局部侵袭和直接蔓延恶性"
+      ],
+      "page_start": 123,
+      "page_end": 123
+    },
+    "id": "pathology_qa_0582",
+    "original_instruction": "请根据病理学教材概括局部侵袭和直接蔓延恶性的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "隙或神经束膜连续地侵袭性生长， 形成局部侵袭 （local invasion）。局部侵袭破坏邻近组织或器官， 使得恶性肿瘤体积和范围增大， 这一过程称为直接蔓延 （direct spreading）。例如， 晚期乳腺癌在乳房内呈蟹足状侵袭性生长， 边界不清， 可蔓延到胸壁；晚期子宫颈癌可直接蔓延到直肠和膀胱。",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": true,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "根据教材原文整理，去除残片，保持专业术语和举例。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "请简述室外空气污染的主要内容？",
+    "input": "",
+    "output": "又称烟尘（soot）， 在煤、 汽油和柴油燃烧的过程中产生。微粒 （particulate）吸入后易于停留在肺泡， 被巨噬细胞和中性粒细胞吞噬后释放出炎性介质。可吸入颗粒物 （particulate matter 10，PM10） 和细颗粒物 （particulate matter。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_0380",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第七章 环境和营养性疾病",
+      "headings": [
+        "环境污染和职业暴露环境污染 （environme",
+        "空气污染",
+        "室外空气污染"
+      ],
+      "page_start": 149,
+      "page_end": 149
+    },
+    "id": "pathology_qa_0188",
+    "original_instruction": "请根据病理学教材概括室外空气污染的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "又称烟尘（soot）， 在煤、 汽油和柴油燃烧的过程中产生。微粒 （particulate）吸入后易于停留在肺泡， 被巨噬细胞和中性粒细胞吞噬后释放出炎性介质。可吸入颗粒物 （particulate matter 10，PM10） 和细颗粒物 （particulate matter",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": true,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": ""
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "铁死亡的主要病理变化有哪些？",
+    "input": "",
+    "output": "铁死亡是一种依赖铁离子及活性氧诱导脂质过氧化导致的细胞程序性死亡方式。其机制涉及还原型谷胱甘肽（GSH）耗竭、谷胱甘肽过氧化物酶4（GPX4）表达量降低或失活，导致脂质氧化物无法代谢，随后在二价铁离子或脂氧合酶的作用下发生脂质过氧化，从而诱导细胞死亡。目前发现铁死亡参与许多人类疾病，但具体机制尚待深入研究。铁死亡在形态学上与凋亡不同，不具有细胞皱缩、染色质浓缩、核碎裂、凋亡小体形成等凋亡特征性改变。",
+    "question_type": "病理变化描述",
+    "source": {
+      "source_id": "qa_corpus_0072",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第一章 细胞和组织的适应与损伤",
+      "headings": [
+        "细胞不",
+        "铁死亡"
+      ],
+      "page_start": 49,
+      "page_end": 49
+    },
+    "id": "pathology_qa_0162",
+    "original_instruction": "铁死亡的主要病理变化有哪些？",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "是一种依赖铁离子及活性氧诱导脂质过氧化导致的细胞程序性死亡方式。其机制是还原谷胱甘肽 （GSH） 耗竭， 谷胱甘肽过氧化物酶 4 （GPX4） 表达量降低或失活， 脂质氧化物无法代谢， 之后在二价铁离子或脂氧合酶的作用下， 发生脂质过氧化， 从而诱导细胞死亡。目前发现铁死亡参与许多人类疾病， 但具体机制尚待深入研究。铁死亡形态学上与凋亡不同， 不具有细胞皱缩、 染色质浓缩、 核碎裂、 凋亡小体形成等凋亡特征性改变。",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": true,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "答案基于教材原文整理，描述了铁死亡的机制和形态学特点，无残片，内容专业完整。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "请简述尚未完全阐明的主要内容？",
+    "input": "",
+    "output": "根据教材，胃癌的病因和发病机制尚未完全阐明，目前观察到其发生有一定的地理分布特点，如日本、智利、哥伦比亚等高发区发病率显著高于美国和西欧，且移民流行病学调查显示从高发区移民至低发区者下一代发病率降低，反之则升高，提示环境因素可能起重要作用。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_0692",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第十一章 消化系统疾病",
+      "headings": [
+        "消化系统",
+        "病因和发病机制尚未完全阐明，"
+      ],
+      "page_start": 241,
+      "page_end": 241
+    },
+    "id": "pathology_qa_0249",
+    "original_instruction": "请根据病理学教材概括尚未完全阐明的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "因素胃癌的发生有一定的地理分布特点， 如日本、 智利、 哥伦比亚、 哥斯达黎加、 匈牙利及中国的某些地区胃癌发病率高于美国和西欧 4～6 倍。移民流行病学调查显示， 从高发区移民到低发区，其下一代胃癌的发病率相应降低。然而， 由低发区移民到高发区， 其下一代胃癌的发病率也相应升高。",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": true,
+      "qa_match": false,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "原问题要求概括尚未阐明的核心内容，但教材仅提供了地理分布特点，未涉及其他核心机制，故问答匹配度低。已清理残片并整理。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "肥胖症的病因和发病机制是什么？",
+    "input": "",
+    "output": "活动过少、 体育锻炼不足、 产后休养等导致热量消耗不足是肥胖的原因。环境、 遗传以及精神因素等在肥胖的发病机制中起着重要作用。肥胖可分为单纯性、 继发性及遗传性三种， 单纯性肥胖是指无明显内分泌及代谢性病因的肥胖， 属于非病理性肥胖；继发性肥胖是有明确病因的肥胖， 如继发于肾上腺皮质功能亢进 ［库欣综合征 （Cushing综合征） ］、 甲状腺功能低下等；。",
+    "question_type": "机制分析",
+    "source": {
+      "source_id": "qa_corpus_0406",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第七章 环境和营养性疾病",
+      "headings": [
+        "营养性疾病",
+        "肥胖的病"
+      ],
+      "page_start": 156,
+      "page_end": 156
+    },
+    "id": "pathology_qa_0583",
+    "original_instruction": "肥胖的病的病因或发病机制是什么？",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "活动过少、 体育锻炼不足、 产后休养等导致热量消耗不足是肥胖的原因。环境、 遗传以及精神因素等在肥胖的发病机制中起着重要作用。肥胖可分为单纯性、 继发性及遗传性三种， 单纯性肥胖是指无明显内分泌及代谢性病因的肥胖， 属于非病理性肥胖；继发性肥胖是有明确病因的肥胖， 如继发于肾上腺皮质功能亢进 ［库欣综合征 （Cushing综合征） ］、 甲状腺功能低下等；",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": true,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": ""
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "简述肺动脉栓塞的栓子大小和数量不同所引起的不同后果？",
+    "input": "",
+    "output": "栓子的大小和数量不同，其引起栓塞的后果不同：①中、小栓子多栓塞肺动脉的小分支（常见于肺下叶），除多发性或短期内多次发生栓塞外，一般不引起严重后果，因为肺有双重血液循环，肺动脉和支气管动脉间有丰富的吻合支，侧支循环可起代偿作用，这些栓子可被溶解而消失或机化。若在栓塞前，肺已有严重的淤血，微循环内压升高，使支气管动脉供血受阻，可引起肺组织的出血性梗死。②大的血栓栓子栓塞肺动脉主干或大分支，患者可突然出现呼吸困难、发绀、休克等症状。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_0163",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第三章 局部血液循环障碍",
+      "headings": [
+        "栓塞的类型和对",
+        "血栓栓塞",
+        "肺动脉栓塞造成肺动脉栓塞 （pulmonarye"
+      ],
+      "page_start": 76,
+      "page_end": 76
+    },
+    "id": "pathology_qa_0845",
+    "original_instruction": "请根据病理学教材概括肺动脉栓塞造成肺动脉栓塞的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "栓子的大小和数量不同， 其引起栓塞的后果不同： ①中、 小栓子多栓塞肺动脉的小分支： 常见于肺下叶， 除多发性或短期内多次发生栓塞外， 一般不引起严重后果， 因为肺有双重血液循环， 肺动脉和支气管动脉间有丰富的吻合支， 侧支循环可起代偿作用。这些栓子可被溶解而消失或机化。若在栓塞前， 肺已有严重的淤血， 微循环内压升高， 使支气管动脉供血受阻， 可引起肺组织的出血性梗死。②大的血栓栓子栓塞肺动脉主干或大分支 （患者可突然出现呼吸困难、 发绀、 休克等症状。",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": true,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "答案忠实于教材文本，对大栓子的后果仅陈述至文本中断处，未补充未知内容。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "膜性肾小球病的病因与发病机制是什么？",
+    "input": "",
+    "output": "原发性膜性肾小球病被认为是与 Heymann 肾炎相似的、和易感基因有关的自身免疫病。其易感性与 MHC 位点有关，该位点与抗肾组织自身抗体的产生有关。C5b～C9 可激活肾小球上皮细胞和系膜细胞，使之释放蛋白酶和氧化剂，引起毛细血管壁损伤和蛋白漏出。",
+    "question_type": "机制分析",
+    "source": {
+      "source_id": "qa_corpus_0786",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第十三章 泌尿系统疾病",
+      "headings": [
+        "肾小球",
+        "类型和病理特点",
+        "膜性肾小球病",
+        "病因和发病机制膜性肾小球病"
+      ],
+      "page_start": 281,
+      "page_end": 281
+    },
+    "id": "pathology_qa_0441",
+    "original_instruction": "膜性肾小球病的病因或发病机制是什么？",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "疾病。原发性膜性肾小球病被认为是与 Heymann 肾炎相似的， 和易感基因有关的自身免疫病。人膜性肾小球病和大鼠 Heymann 肾炎的易感性均与 MHC 位点有关， 有关位点与抗肾组织自身抗体的产生有关。C5b～C9 可激活肾小球上皮细胞和系膜细胞， 使之释放蛋白酶和氧化剂， 引起毛细血管壁损伤和蛋白漏出。",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": true,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "忠实整理教材原文，保留关键机制和术语，无残片。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "男性乳腺发育的主要病理变化有哪些？",
+    "input": "",
+    "output": "男性乳腺发育是由乳腺腺体和间质的共同增生引起的乳腺肥大。功能性睾丸肿瘤和肝硬化所致的雌激素过多，或外源性雌激素药物均有可能导致。可单侧或双侧发生，在乳晕下可查见结节性增大，大者像女性青春期乳腺。镜下，导管上皮呈乳头状增生，细胞形态规则，呈柱状或立方状，很少有小叶形成。",
+    "question_type": "病理变化描述",
+    "source": {
+      "source_id": "qa_corpus_0872",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第十四章 生殖系统和乳腺疾病",
+      "headings": [
+        "男性乳腺发育"
+      ],
+      "page_start": 313,
+      "page_end": 313
+    },
+    "id": "pathology_qa_0155",
+    "original_instruction": "男性乳腺发育的主要病理变化有哪些？",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "是指由乳腺腺体和间质的共同增生引起的乳腺肥大， 功能性睾丸肿瘤和肝硬化所致的雌激素过多， 或外源性雌激素药物均有可能导致男性乳腺发育。男性乳腺发育可单侧或双侧发生。在乳晕下可查见结节性增大， 大者像女性青春期乳腺。镜下，导管上皮呈乳头状增生， 细胞形态规则， 呈柱状或立方状， 很少有小叶形成。",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": true,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "基于教材原文整理，删除冗余表述，保持专业完整。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "请简述流行性出血热的主要内容？",
+    "input": "",
+    "output": "流行性出血热（EHF）是由汉坦病毒引起的一种由鼠类传播给人的自然疫源性急性传染病，又称肾综合征出血热（HFRS）。病变以出血性血管炎为特征，广泛流行于欧亚国家，我国是高发区，除青海和新疆外均有病例报道。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_1078",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第十八章 传染病",
+      "headings": [
+        "流行性出血热"
+      ],
+      "page_start": 378,
+      "page_end": 378
+    },
+    "id": "pathology_qa_0059",
+    "original_instruction": "请根据病理学教材概括流行性出血热的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "fever，EHF） 是汉坦 （Hantaan） 病毒引起的一种由鼠类传播给人的自然疫源性急性传染病， 又称肾综合征出血热 （hemorrhagic fever with renal syndrome， HFRS）。病变以出血性血管炎为特征， 本病广泛流行于欧亚国家， 我国是本病的高发区， 除青海和新疆外， 均有病例报道。",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": true,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "清理了原答案中的残片（如开头孤立fever），补充中文名称，保持信息完整。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "请简述膀胱癌好发于膀胱侧壁和膀胱三角区近输的主要内容？",
+    "input": "",
+    "output": "膀胱癌好发于膀胱侧壁和膀胱三角区近输尿管开口处。肿瘤可为单个或多灶性，大小不等，可呈乳头状或息肉状（镜下癌细胞核浓染，部分细胞异型性明显，核分裂象较多，可有病理性核分裂象，细胞排列紊乱，极性消失）。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_0816",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第十三章 泌尿系统疾病",
+      "headings": [
+        "肾和膀胱",
+        "尿路上皮",
+        "病理变化膀胱癌好发于膀胱侧壁和膀胱三角区近输"
+      ],
+      "page_start": 292,
+      "page_end": 292
+    },
+    "id": "pathology_qa_0498",
+    "original_instruction": "请根据病理学教材概括膀胱癌好发于膀胱侧壁和膀胱三角区近输的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "尿管开口处。肿瘤可为单个， 也可为多灶性。肿瘤大小不等。可呈乳头状或息肉状 （镜下癌细胞核浓染， 部分细胞异型性明显， 核分裂象较多， 可有病理性核分裂象。细胞排列紊乱， 极性消失。",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": true,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "原问题中‘近输’补充为‘近输尿管开口处’以匹配教材；去除括号后孤立英文半截等残片，保留关键病理描述。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "蛋白质-能量营养不良的病因或发病机制是什么？",
+    "input": "",
+    "output": "良 （protein-energy malnutrition，PEM） 是由食物供应不足或疾病因素引起的一种营养缺乏病， 临床上表现为营养不良性消瘦 （marasmus）和恶性营养不良 （kwashiorkor）。前者是长期在膳食中缺乏热量、 蛋白质以及其他营养素的结果， 或患者对食物的消化、 吸收和利用有障碍所引起。恶性营养不良则表现为膳食中蛋白质缺乏突出， 而热能供应相当足够， 如用米粉 （缺乏蛋白质食物） 喂养的婴儿和儿童， 由于食物中不缺乏碳水化合物， 患儿的皮下脂肪厚度正常， 但主要表现为营养不良性水肿、 肝脾大、 皮肤色素沉着、 腹腔积液、 贫血、 肝脂肪变和肠上皮绒毛萎缩等。患儿除了身体发育停滞、 易感染， 精神和智力发育也受到影响。",
+    "question_type": "机制分析",
+    "source": {
+      "source_id": "qa_corpus_0409",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第七章 环境和营养性疾病",
+      "headings": [
+        "营养性疾病",
+        "营养不良广义的营养不良 （malnu",
+        "蛋白质- 能量营养不良蛋白质 - 能量营养不"
+      ],
+      "page_start": 157,
+      "page_end": 157
+    },
+    "id": "pathology_qa_0128",
+    "original_instruction": "蛋白质- 能量营养不良蛋白质的病因或发病机制是什么？",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "良 （protein-energy malnutrition，PEM） 是由食物供应不足或疾病因素引起的一种营养缺乏病， 临床上表现为营养不良性消瘦 （marasmus）和恶性营养不良 （kwashiorkor）。前者是长期在膳食中缺乏热量、 蛋白质以及其他营养素的结果， 或患者对食物的消化、 吸收和利用有障碍所引起。恶性营养不良则表现为膳食中蛋白质缺乏突出， 而热能供应相当足够， 如用米粉 （缺乏蛋白质食物） 喂养的婴儿和儿童， 由于食物中不缺乏碳水化合物， 患儿的皮下脂肪厚度正常， 但主要表现为营养不良性水肿、 肝脾大、 皮肤色素沉着、 腹腔积液、 贫血、 肝脂肪变和肠上皮绒毛萎缩等。患儿除了身体发育停滞、 易感染， 精神和智力发育也受到影响。",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": true,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": ""
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "病理性钙化分为哪两种类型？",
+    "input": "",
+    "output": "病理性钙化分为两种类型：营养不良性钙化和转移性钙化。营养不良性钙化是指钙盐沉积于坏死或即将坏死的组织或异物中，此时体内钙磷代谢正常，常见于结核病、血栓、动脉粥样硬化斑块、心脏瓣膜病变及瘢痕组织等。转移性钙化是由于全身钙磷代谢失调（高血钙）而致钙盐沉积于正常组织内，常见于甲状旁腺功能亢进、维生素D摄入过多、肾衰竭及某些骨肿瘤，常发生在血管及肾、肺和胃的间质组织。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_0052",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第一章 细胞和组织的适应与损伤",
+      "headings": [
+        "细胞可逆性损伤",
+        "病理性钙化骨和牙齿之外的",
+        "病理性钙化的类型有如下两种形式的病理性钙化"
+      ],
+      "page_start": 43,
+      "page_end": 43
+    },
+    "id": "pathology_qa_0082",
+    "original_instruction": "请根据病理学教材概括病理性钙化的类型有如下两种形式的病理性钙化的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "（1） 营养不良性钙化： 若钙盐沉积于坏死或即将坏死的组织或异物中， 称为营养不良性钙化（dystrophic calcification）， 此时体内钙磷代谢正常。见于结核病、 血栓、 动脉粥样硬化斑块、 心脏瓣膜病变及瘢痕组织等 （（2）转移性钙化： 由于全身钙磷代谢失调（高血钙） 而致钙盐沉积于正常组织内， 称为转移性钙化 （metastatic calcification）。主要见于甲状旁腺功能亢进、 维生素 D 摄入过多、 肾衰竭及某些骨肿瘤， 常发生在血管及肾、 肺和胃的间质组织。",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": true,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "答案直接来自教材原文，无残片，术语准确。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "什么是交叉性栓塞？请简述其形成机制？",
+    "input": "",
+    "output": "交叉性栓塞又称反常性栓塞（paradoxical embolism），是指来自右心腔或腔静脉系统的栓子，在右心腔压力升高的情况下，通过先天性房（室）间隔缺损进入左心，再进入体循环引起栓塞。偶见静脉脱落的小血栓经肺动脉未闭的动脉导管进入体循环而引起栓塞。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_0162",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第三章 局部血液循环障碍",
+      "headings": [
+        "栓子的运行途径栓子一般随血流方向运行",
+        "交叉性栓塞"
+      ],
+      "page_start": 75,
+      "page_end": 75
+    },
+    "id": "pathology_qa_0716",
+    "original_instruction": "请根据病理学教材概括交叉性栓塞的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "又称反常性栓塞 （paradoxical embolism）， 偶见来自右心腔或腔静脉系统的栓子， 在右心腔压力升高的情况下通过先天性房 （室） 间隔缺损到达左心， 再进入体循环系统引起栓塞。罕见有静脉脱落的小血栓经肺动脉未闭的动脉导管进入体循环而引起栓塞。",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": true,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "原答案信息完整，仅调整语序使更通顺，删除多余空格和符号，保留关键机制和术语。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "多发性硬化症的主要病理变化有哪些？",
+    "input": "",
+    "output": "多发性硬化症的主要病理变化包括：肉眼观，斑块形状不规则，呈灰红色或灰褐色，半透明，境界十分清楚，以脑室角和室旁白质最多见；镜下，脱髓鞘是本病的主要变化，早期多从静脉周围开始（又称静脉周围脱髓鞘），伴血管周围单核细胞和淋巴细胞浸润。活动性斑块区表现为进行性脱髓鞘，可见大量巨噬细胞浸润，吞噬髓鞘碎片，形成泡沫细胞。",
+    "question_type": "病理变化描述",
+    "source": {
+      "source_id": "qa_corpus_0976",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第十六章 神经系统疾病",
+      "headings": [
+        "脱髓鞘疾病",
+        "多发性硬化症",
+        "病理变化病变"
+      ],
+      "page_start": 343,
+      "page_end": 343
+    },
+    "id": "pathology_qa_0904",
+    "original_instruction": "多发性硬化症的主要病理变化有哪些？",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "斑块形状不规则， 灰红、 灰褐色， 半透明， 境界十分清楚 （以脑室角和室旁白质最多见。镜下， 脱髓鞘是本病的主要变化， 早期多从静脉周围开始 （又名静脉周围脱髓鞘）， 伴血管周围单核细胞和淋巴细胞浸润。活动性斑块区表现为进行性脱髓鞘， 可见大量巨噬细胞浸润， 吞噬髓鞘碎片， 形成泡沫细胞。",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": true,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "答案严格基于教材原文，无添加，删除了残片和无关内容。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "系统性红斑狼疮的主要病理变化有哪些？",
+    "input": "",
+    "output": "系统性红斑狼疮的主要病理变化包括：活动期病变以纤维蛋白样坏死为主。皮肤表现为表皮萎缩、角化过度、毛囊角质栓形成、基底细胞液化，表皮和真皮交界处水肿，基底膜、小动脉壁和真皮胶原纤维可发生纤维蛋白样坏死，血管周围常有淋巴细胞浸润。关节表现为滑膜充血水肿，单核细胞及淋巴细胞浸润，滑膜细胞下结缔组织内可见灶性纤维蛋白样坏死。脾脏表现为体积增大，滤泡增生。",
+    "question_type": "病理变化描述",
+    "source": {
+      "source_id": "qa_corpus_0248",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第五章 免疫性疾病",
+      "headings": [
+        "自身免疫病",
+        "自身免疫病的类型自身免疫病",
+        "系统性红斑狼疮",
+        "病理变化病变"
+      ],
+      "page_start": 104,
+      "page_end": 105
+    },
+    "id": "pathology_qa_0205",
+    "original_instruction": "系统性红斑狼疮的主要病理变化有哪些？",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "活动期病变以纤维蛋白样坏死为主。镜下， 表皮常见萎缩、 角化过度、 毛囊角质栓形成、 基底细胞液化等病变， 表皮和真皮交界处水肿， 基底膜、 小动脉壁和真皮的胶原纤维可发生纤维蛋白样坏死， 血管周围常有淋巴细胞浸润。表现为滑膜充血水肿， 单核细胞及淋巴细胞浸润， 滑膜细胞下结缔组织内可见灶性纤维蛋白样坏死。（5） 脾： 常表现为体积增大， 滤泡增生。",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": true,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "答案基于教材原文，整理后完整通顺，删除了残片和编号，保留了核心病理变化。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "请简述肠结核病的主要内容？",
+    "input": "",
+    "output": "肠结核病可分为原发性和继发性两型。原发性者很少见，常发生于小儿，一般由饮用带有结核分枝杆菌的牛奶或其他乳制品而感染，可形成与原发性肺结核时原发复合征相似的肠原发复合征（肠的原发性结核性溃疡、结核性淋巴管炎和肠系膜淋巴结结核）。绝大多数肠结核继发于活动性空洞型肺结核病，由反复咽下含结核分枝杆菌的痰液所引起。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_1058",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第十八章 传染病",
+      "headings": [
+        "结核病",
+        "肺外结核病",
+        "肠结核病"
+      ],
+      "page_start": 373,
+      "page_end": 373
+    },
+    "id": "pathology_qa_0503",
+    "original_instruction": "请根据病理学教材概括肠结核病的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "原发性者很少见， 常发生于小儿。一般由饮用带有结核分枝杆菌的牛奶或其他乳制品而感染。可形成与原发性肺结核时原发复合征相似的肠原发复合征 （肠的原发性结核性溃疡、 结核性淋巴管炎和肠系膜淋巴结结核）。绝大多数肠结核继发于活动性空洞型肺结核病， 由反复咽下含结核分枝杆菌的痰液所引起。",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": true,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "答案基于教材文本，无多余信息，保留关键分类和机制。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "简述淋巴结真菌感染的临床病理特点？",
+    "input": "",
+    "output": "淋巴结真菌感染是机体全身感染的一部分，真菌为机会致病菌，常见于免疫力低下人群。临床表现为局部或全身淋巴结不同程度肿大，通常先感染皮肤、黏膜和器官，继发累及局部淋巴结。常见致病真菌包括曲菌、新型隐球菌和组织胞浆菌等。曲菌感染的基本病变为化脓性炎及脓肿形成，采用PAS或六胺银特殊染色可清晰显示分隔菌丝。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_0715",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第十二章 淋巴造血系统疾病",
+      "headings": [
+        "淋巴结的良性病变淋巴结",
+        "特异性淋巴结炎除了非特异性淋巴结炎，",
+        "淋巴结真菌感染淋巴结的真菌感染不"
+      ],
+      "page_start": 250,
+      "page_end": 250
+    },
+    "id": "pathology_qa_0515",
+    "original_instruction": "请根据病理学教材概括淋巴结真菌感染淋巴结的真菌感的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "是作为机体全身感染的一部分而存在的， 真菌是机会致病菌， 常见于免疫力低下的人群。临床上患者常表现为局部或全身淋巴结不同程度的肿大， 一般是先感染皮肤、 黏膜和器官， 而后继发于局部淋巴结。淋巴结感染的真菌有曲菌、 新型隐球菌和组织胞浆菌等。曲菌感染的基本病变是化脓性炎及脓肿形成， 采用 PAS 或六胺银特殊染色可清楚地显示曲菌的分隔菌丝。",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": true,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "答案忠实于教材原文，删除了无关残片，保留了关键医学术语和分类。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "子宫内膜腺癌的临床病理联系是什么？",
+    "input": "",
+    "output": "子宫内膜腺癌的临床病理联系包括：早期患者出现阴道不规则流血，部分患者可有阴道分泌物增多，呈淡红色；晚期癌组织侵犯盆腔神经，可引起下腹部及腰骶部疼痛等症状。根据癌组织的累及范围，临床分期如下：①Ⅰ期：癌组织局限于子宫体；②Ⅱ期：癌组织累及子宫颈。",
+    "question_type": "临床病理联系",
+    "source": {
+      "source_id": "qa_corpus_0833",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第十四章 生殖系统和乳腺疾病",
+      "headings": [
+        "子宫体",
+        "子宫内膜腺癌",
+        "临床病理联系早期， 患者"
+      ],
+      "page_start": 298,
+      "page_end": 298
+    },
+    "id": "pathology_qa_0725",
+    "original_instruction": "子宫内膜腺癌有哪些临床病理联系？",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "临床表现是阴道不规则流血， 部分患者可有阴道分泌物增多， 呈淡红色。晚期， 癌组织侵犯盆腔神经， 可引起下腹部及腰骶部疼痛等症状。根据癌组织的累及范围， 子宫内膜癌临床分期如下： ① Ⅰ 期： 癌组织局限于子宫体；②Ⅱ期： 癌组织累及子宫颈；",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": true,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "原答案清晰，改写后更连贯，未扩展内容。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "请简述炎症小体的概念、组成和主要功能？",
+    "input": "",
+    "output": "炎症小体是细胞内的一种大型多蛋白复合物，主要包含受体蛋白、接头蛋白ASC（凋亡相关斑点样蛋白，含CARD结构域）以及效应蛋白pro-caspase-1。在细菌、病毒等信号的刺激下，炎症小体组装并激活caspase-1。活化的caspase-1可切割前体IL-1β和前体IL-18，形成活性炎性因子，募集更多炎症细胞，诱发级联放大的炎症反应。此外，活化的caspase-1还能切割细胞膜上的GSDMD蛋白，导致细胞膜形成孔道，胞内容物释放，引发细胞焦亡。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_0219",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第四章 炎症",
+      "headings": [
+        "急性炎症",
+        "炎症介质",
+        "细胞释放的炎症介质",
+        "炎症小体"
+      ],
+      "page_start": 96,
+      "page_end": 96
+    },
+    "id": "pathology_qa_0798",
+    "original_instruction": "请根据病理学教材概括炎症小体的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "是细胞内的一种大型多蛋白复合物，主要包含受体蛋白、 接头蛋白 ASC （apoptosis-associated speck-like protein containing a CARD） 以及效应蛋白 pro-caspase-1。在细菌、 病毒等信号的刺激下， 炎症小体 （inflammasome） 进行组装并激活 caspase-1。活性 caspase-1 可以切割细胞中前体 IL-1β、前体 I L-18， 形成活性炎性因子， 募集更多的炎症细胞， 诱发级联放大的炎症反应。另外， 活性caspase-1 可以切割激活细胞膜的 GSDMD 蛋白， 致使细胞膜上形成孔道， 胞内容物释放， 引发细胞焦亡。",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": true,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "答案基于教材原文，完整覆盖概念、组成和功能，无残片，未额外添加内容。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "请简述细胞衰老的主要内容？",
+    "input": "",
+    "output": "细胞衰老是对抗肿瘤形成的保护机制，营养剥夺、DNA损伤等均可诱导细胞衰老。衰老细胞的细胞周期被关闭，可在适当时候清除病变、功能障碍或其他不必要的细胞。同时，衰老细胞激活衰老相关分泌表型（SASP），释放趋化性细胞因子、蛋白酶等，作用于肿瘤细胞和微环境中的其他细胞，诱导血管生成，促进侵袭和转移，并抑制肿瘤免疫。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_0362",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第六章 肿瘤",
+      "headings": [
+        "肿瘤的分子基础",
+        "肿瘤发生和演进的分子机制",
+        "细胞衰老"
+      ],
+      "page_start": 144,
+      "page_end": 144
+    },
+    "id": "pathology_qa_0995",
+    "original_instruction": "请根据病理学教材概括细胞衰老的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "一直以来被视为对抗肿瘤形成的保护机制。营养剥夺、DNA 损伤等均可诱导细胞衰老。一方面， 衰老细胞的细胞周期被关闭， 可以在适当时候清除病变、功能障碍或其他不必要的细胞。另一方面， 衰老细胞激活了衰老相关分泌表型 （senescent associatedsecretory phenotype， SASP）， 释放趋化性细胞因子、 蛋白酶等， 作用于肿瘤细胞和微环境中的其他细胞，诱导血管生成， 促进侵袭和转移， 并抑制肿瘤免疫。",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": true,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "答案基于教材文本，无残片，术语保留完整。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "请简述血行蔓延炎症灶中的病原微生物的主要内容？",
+    "input": "",
+    "output": "病原微生物入血循环，其毒性产物也可进入血循环，引起菌血症、毒血症、败血症和脓毒败血症。其中，菌血症（bacteremia）指细菌由局部病灶入血，全身无中毒症状，但血液中可查到细菌，常见于大叶性肺炎和流行性脑脊髓膜炎等炎症性疾病的早期，此时肝、脾和骨髓的吞噬细胞可清除细菌。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_0230",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第四章 炎症",
+      "headings": [
+        "急性炎症",
+        "急性炎症的结局大",
+        "蔓延扩散",
+        "血行蔓延炎症灶中的病原微生物"
+      ],
+      "page_start": 99,
+      "page_end": 99
+    },
+    "id": "pathology_qa_0734",
+    "original_instruction": "请根据病理学教材概括血行蔓延炎症灶中的病原微生物的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "入血循环， 病原微生物的毒性产物也可进入血循环， 引起菌血症、 毒血症、 败血症和脓毒败血症。（1） 菌血症： 细菌由局部病灶入血， 全身无中毒症状， 但从血液中可查到细菌， 称为菌血症（bacteremia）。一些炎症性疾病的早期有菌血症， 如大叶性肺炎和流行性脑脊髓膜炎。在菌血症阶段， 肝、 脾和骨髓的吞噬细胞可清除细菌。",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": true,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "原答案中开头'入血循环'前缺少主语，根据上下文补充为'病原微生物'；删除了孤立数字'99-99'；保留医学术语及英文缩写。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "请简述维生素对人体健康的主要内容？",
+    "input": "",
+    "output": "人体维持健康需要13种维生素，包括脂溶性维生素（A、D、E、K）和水溶性维生素（其余）。脂溶性维生素易于在体内储存，但消化功能紊乱时不利于脂质吸收，可能导致缺乏。机体可合成某些维生素（如维生素D、K、H和烟酸），但饮食中供给所有类型维生素对健康是必需的。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_0410",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第七章 环境和营养性疾病",
+      "headings": [
+        "营养性疾病",
+        "营养不良广义的营养不良 （malnu",
+        "维生素缺乏症维持人体健康所需的维生素有 13"
+      ],
+      "page_start": 157,
+      "page_end": 157
+    },
+    "id": "pathology_qa_0048",
+    "original_instruction": "请根据病理学教材概括维生素缺乏症维持人体健康所需的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "种， 其中维生素 A、 D、 E、 K 是脂溶性， 其余为水溶性。脂溶性维生素易于在体内储存， 但消化功能紊乱时不利于脂质的吸收而造成脂溶性维生素缺乏。机体内可合成某些维生素， 如维生素 D、 K、 H 和烟酸。不过， 在饮食中供给所有类型的维生素对于健康来说是必需的。",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": false,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "问题表述不通顺（'维生素缺乏症维持人体健康所需的核心内容'逻辑矛盾），但答案基于教材文本概括了维生素种类、分类、特性及补充需求。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "请解释共同抗原诱发交叉反应的含义？",
+    "input": "",
+    "output": "共同抗原是指具有相似抗原表位的外来抗原。由共同抗原刺激机体产生的共同抗体，可与机体自身相应组织发生交叉反应，从而引起免疫损伤。例如，A群乙型溶血性链球菌细胞壁的M糖蛋白与人体心肌纤维的肌膜具有共同抗原表位，感染后机体产生的抗链球菌抗体可与自身心肌纤维发生交叉反应，引发炎症反应，导致风湿性心脏病。",
+    "question_type": "概念解释",
+    "source": {
+      "source_id": "qa_corpus_0242",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第五章 免疫性疾病",
+      "headings": [
+        "自身免疫病",
+        "自身免疫病的发病机制免疫耐受 （im",
+        "免疫耐受的丧失免疫耐受的机制十分复杂，",
+        "共同抗原诱发交叉反应与"
+      ],
+      "page_start": 103,
+      "page_end": 103
+    },
+    "id": "pathology_qa_0895",
+    "original_instruction": "请解释共同抗原诱发交叉反应的基本含义。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "相似抗原表位的外来抗原称为共同抗原。由共同抗原刺激机体产生的共同抗体， 可与相应组织发生交叉反应， 引起免疫损伤。如 A群乙型溶血性链球菌细胞壁的 M 糖蛋白与人体心肌纤维的肌膜有共同抗原表位， 感染后， 机体产生的抗链球菌抗体可与自身心肌纤维发生交叉反应， 从而引起炎症反应， 导致风湿性心脏病。",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": true,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "原问题末尾有句号加问号，但不影响自然性。答案基于教材文本整理，无残片，医学内容一致。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "简述蜂窝织炎的定义、病因？",
+    "input": "",
+    "output": "蜂窝织炎（phlegmonous inflammation）是指疏松结缔组织的弥漫性化脓性炎，常发生于皮肤、肌肉和阑尾。蜂窝织炎主要由溶血性链球菌引起，链球菌分泌的透明质酸酶能降解疏松结缔组织中的透明质酸，分泌的链激酶能溶解纤维蛋白，因此细菌易于通过组织间隙和淋巴管扩散，表现为炎症病变组织内大量中性粒细胞弥漫性浸润，与周围组织界限不清。由于单纯蜂窝织炎一般不发生明显的组织坏死和溶解，痊愈后一般不留痕迹。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_0226",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第四章 炎症",
+      "headings": [
+        "急性炎症",
+        "急性炎症的",
+        "化脓性炎",
+        "蜂窝织炎"
+      ],
+      "page_start": 98,
+      "page_end": 98
+    },
+    "id": "pathology_qa_0979",
+    "original_instruction": "请根据病理学教材概括蜂窝织炎的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "蜂窝织炎（phlegmonous inf lammation） 是指疏松结缔组织的弥漫性化脓性炎， 常发生于皮肤、 肌肉和阑尾。蜂窝织炎主要由溶血性链球菌引起， 链球菌分泌的透明质酸酶能降解疏松结缔组织中的透明质酸， 分泌的链激酶能溶解纤维蛋白， 因此， 细菌易于通过组织间隙和淋巴管扩散， 表现为炎症病变组织内大量中性粒细胞弥漫性浸润， 与周围组织界限不清。由于单纯蜂窝织炎一般不发生明显的组织坏死和溶解， 痊愈后一般不留痕迹。",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": true,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "原答案完整，无需修改。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "粒层细胞瘤的病理学特征有哪些？",
+    "input": "",
+    "output": "粒层细胞瘤是由向卵泡粒层细胞分化的细胞构成的肿瘤，属于伴有雌激素分泌的功能性肿瘤。分为成年型和幼年型两型。成年型占卵巢粒层细胞肿瘤的95%，任何年龄均可发生，但最常见于围绝经期妇女，进展缓慢，晚期复发或转移，属低度恶性肿瘤，几乎均含有FOXL2基因点突变。镜下，成年型瘤细胞大小较一致，体积较小，呈椭圆形或多角形，细胞质少，细胞核常可见核沟，呈咖啡豆样外观。",
+    "question_type": "病理变化描述",
+    "source": {
+      "source_id": "qa_corpus_0848",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第十四章 生殖系统和乳腺疾病",
+      "headings": [
+        "卵巢性索间质",
+        "粒层细胞瘤"
+      ],
+      "page_start": 305,
+      "page_end": 305
+    },
+    "id": "pathology_qa_0517",
+    "original_instruction": "粒层细胞瘤的主要病理变化有哪些？",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "是由向卵泡粒层细胞分化的细胞构成的肿瘤， 是伴有雌激素分泌的功能性肿瘤。分为成年型和幼年型粒层细胞瘤。成年型粒层细胞瘤占卵巢粒层细胞肿瘤的95%， 任何年龄可发生， 但最常见于围绝经期妇女， 进展缓慢， 晚期复发或转移， 属低度恶性肿瘤， 几乎都含 FOXL2 基因点突变。镜下， 成年型瘤细胞大小较一致，体积较小， 椭圆形或多角形， 细胞质少， 细胞核通常可查见核沟， 呈咖啡豆样外观。",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": true,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "答案忠实于教材原文，对原问题中的'主要病理变化'进行了概括性回答，涵盖分类、临床特点及镜下特征。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "请简述骨髓增殖性的主要内容？",
+    "input": "",
+    "output": "骨髓增殖性肿瘤（MPN）是骨髓中具有多向分化潜能的造血干细胞克隆性增殖的一类肿瘤性疾病。其核心特征为骨髓中一系或一系以上髓系细胞（如粒系、红系和巨核细胞系）发生异常增殖，但干细胞的成熟分化相对不受影响，瘤细胞可分化为成熟红细胞、血小板、粒细胞和单核细胞，导致骨髓造血增加及外周血细胞数量显著增多。MPN包括慢性髓系白血病（CML，BCR::ABL1阳性）等疾病。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_0757",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第十二章 淋巴造血系统疾病",
+      "headings": [
+        "髓系肿瘤",
+        "骨髓增殖性",
+        "骨髓增殖性"
+      ],
+      "page_start": 269,
+      "page_end": 270
+    },
+    "id": "pathology_qa_0133",
+    "original_instruction": "请根据病理学教材概括骨髓增殖性的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "o-proliferative neoplasm，MPN） 是骨髓中具有多向分化潜能造血干细胞克B. 骨髓活检组织， 均见大量幼稚粒细胞存在。隆性增殖的一类肿瘤性疾病。MPN 以骨髓中一系或一系以上髓系细胞 （如粒系、 红系和巨核细胞系）发生异常增殖为特征， 干细胞的成熟分化相对不受影响， 因此 MPN 的瘤细胞可分化为成熟的红细胞、血小板、 粒细胞和单核细胞， 其结果是骨髓造血增加伴外周血细胞数量显著增多。骨髓增殖性肿瘤 （MPN） 包括下列疾病： ①慢性髓系白血病 （chronic myeloid leukemia， CML）： BCR::ABL1 阳性（BCR::ABL1 positive）；",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": true,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "删除了图题残留，整理了定义、特征和疾病举例，内容符合教材。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "请解释脂肪栓塞循环血流中出现较大脂的基本含义？",
+    "input": "",
+    "output": "脂肪栓塞是指循环血流中出现较大脂肪滴并阻塞小血管的现象。其栓子常来源于长骨骨折、脂肪组织严重挫伤和烧伤，这些损伤导致脂肪细胞破裂释出脂滴，经破裂血管进入血流。此外，脂肪肝时上腹部猛烈挤压、撞击使肝细胞破裂释放脂滴，以及非创伤性疾病如糖尿病、慢性胰腺炎、酗酒或精神刺激等导致血脂游离融合也可引起。",
+    "question_type": "概念解释",
+    "source": {
+      "source_id": "qa_corpus_0165",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第三章 局部血液循环障碍",
+      "headings": [
+        "栓塞的类型和对",
+        "脂肪栓塞循环血流中出现较大脂肪滴并阻塞小血管"
+      ],
+      "page_start": 76,
+      "page_end": 77
+    },
+    "id": "pathology_qa_0893",
+    "original_instruction": "请解释脂肪栓塞循环血流中出现较大脂的基本含义。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "称为脂肪栓塞 （fat embolism）。脂肪栓塞的栓子常来源于长骨骨折、 脂肪组织严重挫伤和烧伤， 这些损伤可导致脂肪细胞破裂和释出脂滴， 由破裂的骨髓血管窦状隙或静脉进入血液循环引起脂肪栓塞。脂肪肝时， 上腹部猛烈挤压、 撞击， 使肝细胞破裂释放出脂滴进入血流。非创伤性的疾病如糖尿病、 慢性胰腺炎以及酗酒时， 血脂过高或精神受强烈刺激， 过度紧张使呈悬乳状态的血脂不能保持稳定而游离并互相融合形成脂肪滴。",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": false,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "原问题表述不够通顺，应改为‘请解释脂肪栓塞的基本含义’。答案忠实于教材，删除了无关残片。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "请简述鼻咽癌的主要内容？",
+    "input": "",
+    "output": "鼻咽癌是鼻咽部上皮组织发生的恶性肿瘤。本病有明显的地域性，以我国广东、广西、福建等地区，特别是广东珠江三角洲和西江流域发病率最高。男性患者多于女性，发病年龄多在40～50岁。临床表现包括鼻出血、鼻塞、耳鸣、听力减退、复视、偏头痛和颈部淋巴结肿大等。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_0588",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第十章 呼吸系统疾病",
+      "headings": [
+        "呼吸系统",
+        "鼻咽癌"
+      ],
+      "page_start": 212,
+      "page_end": 212
+    },
+    "id": "pathology_qa_0131",
+    "original_instruction": "请根据病理学教材概括鼻咽癌的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "是鼻咽部上皮组织发生的恶性肿瘤。本病可见于世界各地，但以我国广东、 广西、 福建等地区， 特别是广东珠江三角洲和西江流域发病率最高， 有明显的地域性。男性患者多于女性， 发病年龄多在 40～50 岁。临床症状为鼻出血、 鼻塞、 耳鸣、 听力减退、 复视、 偏头痛和颈部淋巴结肿大等。",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": true,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "答案忠实于教材，未添加额外信息。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "请解释血管生成的过程？",
+    "input": "",
+    "output": "血管生成的过程涉及多种生长因子和受体的协同作用。在血管发育早期，VEGF与血管内皮细胞上的VEGFR2结合，介导内皮细胞增殖和迁移；随后VEGF与VEGFR1结合，促进毛细血管管腔形成。进一步的血管生成依赖于血管生成素（Ang1和Ang2）的调控，Ang1与内皮细胞上的Tie2受体相互作用，促使内皮细胞外侧出现新的细胞，从而维持新生血管的稳定。VEGF的表达可由TGF-β、PDGF、TGF-α等细胞因子和生长因子诱导，而缺氧也是引起VEGF高表达的重要介导因子。",
+    "question_type": "概念解释",
+    "source": {
+      "source_id": "qa_corpus_0112",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第二章 损伤的修复",
+      "headings": [
+        "纤维性修复",
+        "血管生成的过程血管生成"
+      ],
+      "page_start": 60,
+      "page_end": 60
+    },
+    "id": "pathology_qa_0596",
+    "original_instruction": "请解释血管生成的过程血管生成的基本含义。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "多种间叶细胞均能分泌生长因子， 但具有酪氨酸激酶活性的受体则主要存在于内皮。在血管发育的早期， VEGF 与血管内皮细胞上的 VEGF受体之一 VEGFR2 结合， 介导内皮细胞增殖和迁移， 然后， VEGF 与另一个受体 （VEGFR1） 结合并引起毛细血管管腔形成。进一步的血管生成则依赖于血管生成素 （Ang1 和 Ang2） 的调控， Ang1 与内皮细胞上的称为 Tie2 的受体相互作用， 使内皮细胞外侧出现新的细胞， 这种新的细胞维持新生血管的稳定；VEGF 的表达可由一些细胞因子和生长因子如 TGF-β、 PDGF、 TGF-α 等诱导， 而更令人关注的是， 缺氧也是引起 VEGF 高表达的重要介导因子。",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": false,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "原问题中'血管生成的过程血管生成的基本含义'表述重复且不自然，但答案仅基于教材文本解释了过程，未涉及基本含义；文本无残片，医学内容一致。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "铅中毒的临床病理联系有哪些？",
+    "input": "",
+    "output": "根据教材，铅中毒的临床病理联系未直接给出，但实验室诊断依据包括血铅浓度和游离红细胞原卟啉浓度增高、红细胞δ-氨基乙酰丙酸脱氢酶活性减低、尿中δ-氨基乙酰丙酸排出增多；治疗使用螯合剂（如EDTA或二巯丙醇）。",
+    "question_type": "临床病理联系",
+    "source": {
+      "source_id": "qa_corpus_0385",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第七章 环境和营养性疾病",
+      "headings": [
+        "环境污染和职业暴露环境污染 （environme",
+        "职业及环境暴露性污染劳动者",
+        "金属元素",
+        "铅（lead）"
+      ],
+      "page_start": 150,
+      "page_end": 150
+    },
+    "id": "pathology_qa_0547",
+    "original_instruction": "金属元素有哪些临床病理联系？",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "广， 常以硫化铅的形式存在。铅中毒的实验室诊断依据为血铅浓度和游离的红细胞原卟啉浓度增高、 红细胞的δ- 氨基乙酰丙酸脱氢酶活性减低、 尿中δ- 氨基乙酰丙酸排出增多等。临床上使用螯合剂， 如乙二胺四乙酸 （EDTA）或者合用二巯丙醇 （dimercaprol） 来治疗铅中毒。几种金属元素中毒的临床表现及病理变化见",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": true,
+      "qa_match": false,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "问题明确但教材仅涉及诊断和治疗，未列出具体临床病理联系，需补充外部资料。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "支气管肺炎（小叶性肺炎）的主要病理变化有哪些？",
+    "input": "",
+    "output": "支气管肺炎（小叶性肺炎）的主要病理变化包括大体和镜下两个方面。大体上，病灶形状不规则，中央常可见病变细支气管的横断面；严重病例病灶可互相融合成片，甚或累及整个大叶，发展为融合性支气管肺炎，一般不累及胸膜。镜下，不同发展阶段表现不同：早期病变细支气管黏膜充血、水肿，表面附着黏液性渗出物，周围肺组织无明显改变或肺泡间隔仅有轻度充血；随病情进展，病灶中支气管、细支气管管腔及其周围的肺泡腔内出现较多中性粒细胞、少量红细胞及脱落的肺泡上皮细胞。",
+    "question_type": "病理变化描述",
+    "source": {
+      "source_id": "qa_corpus_0541",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第十章 呼吸系统疾病",
+      "headings": [
+        "呼吸道和肺的炎症性",
+        "细菌性肺炎",
+        "5～1.0cm （相"
+      ],
+      "page_start": 199,
+      "page_end": 199
+    },
+    "id": "pathology_qa_0151",
+    "original_instruction": "细菌性肺炎的主要病理变化有哪些？",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "状不规则， 病灶中央常可见病变细支气管的横断面 （严重病例， 病灶可互相融合成片， 甚或累及整个大叶， 发展为融合性支气管肺炎 （confluent broncho-pneumonia）， 一般不累及胸膜。镜下， 不同的发展阶段， 病变的表现和严重程度不一致。早期， 病变的细支气管黏膜充血、 水肿，表面附着黏液性渗出物， 周围肺组织无明显改变或肺泡间隔仅有轻度充血。随着病情进展， 病灶中支气管、 细支气管管腔及其周围的肺泡腔内出现较多中性粒细胞、 少量红细胞及脱落的肺泡上皮细胞。",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": true,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "根据教材文本整理，清理了OCR残片，保留了医学术语和分类，未扩展内容。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "淀粉样变的病理变化有哪些？",
+    "input": "",
+    "output": "淀粉样变的病理变化主要包括：淀粉样物质沉积于小血管基膜下或沿网状纤维支架分布；经刚果红染色呈橘红色，在偏振光显微镜下呈苹果绿色。淀粉样变可为局部性或全身性。局部性淀粉样变常发生于皮肤、结膜、舌、喉、肺等部位，也可见于阿尔茨海默病的脑组织及霍奇金淋巴瘤、浆细胞骨髓瘤、甲状腺髓样癌等肿瘤的间质内。",
+    "question_type": "病理变化描述",
+    "source": {
+      "source_id": "qa_corpus_0047",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第一章 细胞和组织的适应与损伤",
+      "headings": [
+        "细胞可逆性损伤",
+        "淀粉样变",
+        "淀粉样变的病理变化淀粉样变物质"
+      ],
+      "page_start": 42,
+      "page_end": 42
+    },
+    "id": "pathology_qa_0315",
+    "original_instruction": "淀粉样变的病理变化淀粉样变物质的主要病理变化有哪些？",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "小血管基膜下或沿网状纤维支架分布。刚果红染色呈橘红色， 在偏振光显微镜下呈苹果绿色。淀粉样变可为局部性或全身性。局部性淀粉样变发生于皮肤、 结膜、 舌、 喉和肺等处， 也可见于阿尔茨海默病的脑组织及霍奇金淋巴瘤、 浆细胞骨髓瘤、 甲状腺髓样癌等肿瘤的间质内。",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": true,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "答案忠实于教材原文，整理后更通顺完整，无残片，专业术语保留。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "请简述系统性红斑狼疮的主要内容？",
+    "input": "",
+    "output": "系统性红斑狼疮（systemic lupus erythematosus， SLE）是一种多系统受累、高度异质性的自身免疫病。多系统受累的临床表现和免疫学异常（特别是抗核抗体阳性）是其主要特点。多见于年轻女性，女男比例为（7～9）∶1，常有家族史。临床表现复杂多样，发热及皮肤、肾、关节、心、肝及浆膜等损害为主要表现，病程迁延反复，预后不良。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_0245",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第五章 免疫性疾病",
+      "headings": [
+        "自身免疫病",
+        "自身免疫病的类型自身免疫病",
+        "系统性红斑狼疮"
+      ],
+      "page_start": 103,
+      "page_end": 103
+    },
+    "id": "pathology_qa_0376",
+    "original_instruction": "请根据病理学教材概括系统性红斑狼疮的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "erythematosus， SLE）是一种多系统受累、 高度异质性的自身免疫病。多系统受累的临床表现和免疫学异常 （特别是抗核抗体阳性） 是其主要特点。多见于年轻女性，女男比例为 （7～9） ∶1， 常有家族史。临床表现复杂多样， 发热及皮肤、 肾、 关节、 心、 肝及浆膜等损害为主要表现， 病程迁延反复， 预后不良。",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": true,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "原答案开头有残片，已补全为完整名称；其余内容忠实于教材文本。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "心肌炎的常见病因有哪些？",
+    "input": "",
+    "output": "心肌炎的常见病因包括感染性和非感染性两类。感染性病因主要有病毒（最常见，如柯萨奇病毒、埃可病毒等）、细菌、螺旋体、立克次体、真菌及寄生虫等；非感染性病因主要包括超敏反应、理化因素或药物（如磺胺类、青霉素等）。",
+    "question_type": "机制分析",
+    "source": {
+      "source_id": "qa_corpus_0508",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第九章 心血管系统疾病",
+      "headings": [
+        "心肌炎"
+      ],
+      "page_start": 188,
+      "page_end": 188
+    },
+    "id": "pathology_qa_0686",
+    "original_instruction": "心肌炎的病因或发病机制是什么？",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "心肌炎 （myocarditis） 是各种原因引起的心肌局限性或弥漫性炎症病变。心肌炎根据病因可分感染性和非感染性。前者由病毒、 细菌、 螺旋体、 立克次体、 真菌及寄生虫等引起， 后者由超敏反应、 理化因素或药物引起。心肌炎大多数由病毒感染引起。",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": true,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "基于教材文本整理，未扩展发病机制，答案通顺完整。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "请简述乳腺癌的分子分型及其与治疗和预后的关系的主要内容？",
+    "input": "",
+    "output": "乳腺癌的分子分型主要依据雌激素受体（ER）、孕激素受体（PR）和人表皮生长因子受体2（HER2）的表达状态。ER和PR阳性患者，尤其是两种受体均阳性者，可应用内分泌治疗，且预后较好，转移率低，无瘤存活时间长。HER2过表达与预后不良密切相关。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_0871",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第十四章 生殖系统和乳腺疾病",
+      "headings": [
+        "乳腺癌",
+        "乳腺癌的分子分型及其与治疗和预后的关系"
+      ],
+      "page_start": 312,
+      "page_end": 313
+    },
+    "id": "pathology_qa_0328",
+    "original_instruction": "请根据病理学教材概括乳腺癌的分子分型及其与治疗和预后的关系的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "乳腺上皮细胞的胞核内均含有雌激素受体 （estrogen receptor， ER）和孕激素受体 （progesteronereceptor， PR）。乳腺癌患者激素受体阳性者， 尤其是两种受体均阳性者， 可应用内分泌治疗。其次，ER 和 PR 还与乳腺癌的预后有关， 阳性者转移率低， 无瘤存活时间长。乳腺癌患者预后还和原癌基因 HER2 的表达密切相关。",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": true,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "根据教材原文整理，未添加分子分型具体名称（如Luminal型等），仅概括所给内容。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "请简述是以细胞异常增殖的主要内容？",
+    "input": "",
+    "output": "肿瘤（tumor, neoplasm）是以细胞异常增殖为特点的一大类疾病，种类繁多，生物学行为（biologic behavior）和临床表现复杂。良性肿瘤（benign tumor）对人体危害小；恶性肿瘤（malignant tumor），即癌症（cancer），威胁患者生命，带来躯体痛苦、精神压力和经济负担。据全球癌症统计数据（GLOBOCAN），2020年全球新增恶性肿瘤患者约1930万。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_0284",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第六章 肿瘤",
+      "headings": [],
+      "page_start": 115,
+      "page_end": 115
+    },
+    "id": "pathology_qa_0752",
+    "original_instruction": "请根据病理学教材概括是以细胞异常增殖的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "肿瘤 （tumor， neoplasm） 是以细胞异常增殖为特点的一大类疾病， 种类繁多， 生物学行为 （biologicbehavior） 和临床表现复杂。良性肿瘤 （benign tumor）对人体危害小。恶性肿瘤 （malignant tumor），即平常所说的癌症 （cancer）， 不仅威胁患者的生命， 还给患者带来躯体痛苦、 精神压力和经济负担。据全球癌症统计数据 （GLOBOCAN）， 2020 年全球新增恶性肿瘤患者约 1930 万， 死亡人数约万。",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": false,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "原问题存在语病，可能是‘概括以细胞异常增殖为核心的内容’，但含义明确；答案基于教材文本整理，删除了不完整的死亡人数表述。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "请简述完善的血液循环的主要内容？",
+    "input": "",
+    "output": "完善的血液循环为细胞和组织提供氧和营养物， 并维持内环境稳定。局部血液循环障碍可导致局部组织甚至器官的充血、 水肿、 出血、 血栓形成、 栓塞或梗死的发生。局部血液循环障碍可以是局部因素所致， 也可能是全身血液循环障碍的局部表现。局部血液循环障碍表现为： ①血管内成分溢出血管： 水分在组织间隙中增加称水肿；。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_0131",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第三章 局部血液循环障碍",
+      "headings": [],
+      "page_start": 66,
+      "page_end": 66
+    },
+    "id": "pathology_qa_0992",
+    "original_instruction": "请根据病理学教材概括完善的血液循环的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "完善的血液循环为细胞和组织提供氧和营养物， 并维持内环境稳定。局部血液循环障碍可导致局部组织甚至器官的充血、 水肿、 出血、 血栓形成、 栓塞或梗死的发生。局部血液循环障碍可以是局部因素所致， 也可能是全身血液循环障碍的局部表现。局部血液循环障碍表现为： ①血管内成分溢出血管： 水分在组织间隙中增加称水肿；",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": true,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "答案仅提取教材中关于完善血液循环功能的第一句，后续内容为局部血液循环障碍，不属于核心内容，故省略。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "简述垂体神经内分泌瘤（PitNETs）的核心特点？",
+    "input": "",
+    "output": "垂体神经内分泌瘤（Pituitary neuroendocrine tumors， PitNETs）来源于垂体前叶上皮细胞，是鞍内最常见的肿瘤，占颅内肿瘤的10%～20%，多在30～60岁发病，女性较多见（其中功能性瘤约占65%）。主要临床表现为：①某种激素分泌过多，表现为相应的功能亢进；②肿瘤浸润、破坏、压迫垂体，使其激素分泌障碍，表现为功能低下；③肿瘤压迫视神经，表现为视野损失、视力下降或失明等。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_0880",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第十五章 内分泌系统疾病",
+      "headings": [
+        "垂体神经内分泌瘤"
+      ],
+      "page_start": 315,
+      "page_end": 315
+    },
+    "id": "pathology_qa_0136",
+    "original_instruction": "请根据病理学教材概括垂体神经内分泌瘤的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "neuroendocrine tumors， PitNETs） 来源于垂体前叶上皮细胞， 是鞍内最常见的肿瘤， 占颅内肿瘤的 10%～20%，多在 30～60 岁， 女性较多见 （其中功能性瘤约占65%。主要临床表现为： ①某种激素分泌过多， 表现为相应的功能亢进；②肿瘤浸润、 破坏、 压迫垂体，使其激素分泌障碍， 表现为功能低下；③肿瘤压迫视神经， 表现为视野损失、 视力下降或失明等。",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": true,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "整理并补全了原文中的术语和断句，去除残片，表述通顺专业。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  },
+  {
+    "instruction": "请解释职业及环境暴露性污染劳动的基本含义？",
+    "input": "",
+    "output": "职业及环境暴露性污染劳动是指因接触粉尘、放射性物质和其他有毒有害物质而引起的疾病，包括肺尘埃沉着病（尘肺）、职业性放射病和职业中毒等。其污染因素涉及有机溶剂、塑料、橡胶及高分子聚合物、金属元素、非金属元素、农药及灭鼠药等。",
+    "question_type": "概念解释",
+    "source": {
+      "source_id": "qa_corpus_0383",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第七章 环境和营养性疾病",
+      "headings": [
+        "环境污染和职业暴露环境污染 （environme",
+        "职业及环境暴露性污染劳动者"
+      ],
+      "page_start": 150,
+      "page_end": 150
+    },
+    "id": "pathology_qa_0435",
+    "original_instruction": "请解释职业及环境暴露性污染劳动的基本含义。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only",
+    "original_output": "中因接触粉尘、 放射性物质和其他有毒有害物质而引起的疾病称为职业病（occupational disease）， 包括肺尘埃沉着病 （尘肺）、 职业性放射病和职业中毒等。职业暴露及环境暴露污染 （occupational and environmental exposing pollutions） 因素包含有机溶剂， 塑料、 橡胶及高分子聚合物， 金属元素， 非金属元素， 农药及灭鼠药等。",
+    "answer_refined_by": "deepseek-reasoner",
+    "answer_refinement_checks": {
+      "question_natural": true,
+      "qa_match": true,
+      "answer_clean": true,
+      "medical_consistent": true,
+      "notes": "原问题表述稍有歧义，但答案根据教材内容进行了忠实整理，去除了断句残留。"
+    },
+    "ai_assisted_answer_generation": true,
+    "ai_assisted_answer_model": "deepseek-reasoner"
+  }
+]

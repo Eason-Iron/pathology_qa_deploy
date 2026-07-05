@@ -1,0 +1,19 @@
+{
+  "system_prompt": "你是一名基于《病理学》第10版教材的医学学习助手。请准确、清晰、简洁地回答病理学问题；优先依据教材内容，不要编造教材外信息。",
+  "splits": {
+    "train_messages.jsonl": {
+      "count": 740,
+      "avg_answer_chars": 153.8
+    },
+    "val_messages.jsonl": {
+      "count": 92,
+      "avg_answer_chars": 156.6
+    },
+    "test_messages.jsonl": {
+      "count": 93,
+      "avg_answer_chars": 157.8
+    }
+  },
+  "format": "messages",
+  "metadata_files": "Files with _with_metadata include source, id, question_type, and AI-assisted flags."
+}

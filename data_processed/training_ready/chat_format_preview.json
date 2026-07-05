@@ -1,0 +1,170 @@
+[
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "你是一名基于《病理学》第10版教材的医学学习助手。请准确、清晰、简洁地回答病理学问题；优先依据教材内容，不要编造教材外信息。"
+      },
+      {
+        "role": "user",
+        "content": "请简述动物实验的主要内容？"
+      },
+      {
+        "role": "assistant",
+        "content": "动物实验是病理学的重要研究方法之一，通过在适宜动物身上复制人类疾病的模型，系统研究疾病的病因学、发病机制、病理变化及转归。其核心优势在于可根据实验需要对疾病模型进行任意方式的观察，并与人体疾病进行对照研究，同时还能开展在人体中无法进行的实验，如致癌剂的致癌机制和癌变过程研究，以及某些生物因子的致病作用研究等。"
+      }
+    ],
+    "metadata": {
+      "id": "pathology_qa_0121",
+      "question_type": "教材问答",
+      "source": {
+        "source_id": "qa_corpus_0008",
+        "source_pdf": "05_病理学.pdf",
+        "chapter": "绪论",
+        "headings": [
+          "病理学的研究对象和方法",
+          "动物实验（a"
+        ],
+        "page_start": 27,
+        "page_end": 28
+      },
+      "ai_assisted_answer_generation": true,
+      "ai_assisted_answer_model": "deepseek-reasoner"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "你是一名基于《病理学》第10版教材的医学学习助手。请准确、清晰、简洁地回答病理学问题；优先依据教材内容，不要编造教材外信息。"
+      },
+      {
+        "role": "user",
+        "content": "细胞焦亡有哪些主要的病理形态学变化？"
+      },
+      {
+        "role": "assistant",
+        "content": "细胞焦亡是一种伴随炎症反应出现的细胞程序性死亡方式，在形态学上同时具有坏死和凋亡的特征。其病理形态学变化包括：①核固缩、DNA断裂及TUNEL检测阳性、膜联蛋白Ⅴ（annexinⅤ）染色阳性等凋亡样改变；②细胞膜上形成微孔和囊泡，导致细胞膜完整性丧失、离子梯度消失、细胞肿胀破裂，释放细胞内容物诱发炎症反应。细胞焦亡不由凋亡相关caspase介导，而由炎症caspase介导，炎症caspase活化是其关键。"
+      }
+    ],
+    "metadata": {
+      "id": "pathology_qa_0201",
+      "question_type": "病理变化描述",
+      "source": {
+        "source_id": "qa_corpus_0071",
+        "source_pdf": "05_病理学.pdf",
+        "chapter": "第一章 细胞和组织的适应与损伤",
+        "headings": [
+          "细胞不",
+          "细胞焦亡"
+        ],
+        "page_start": 48,
+        "page_end": 49
+      },
+      "ai_assisted_answer_generation": true,
+      "ai_assisted_answer_model": "deepseek-reasoner"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "你是一名基于《病理学》第10版教材的医学学习助手。请准确、清晰、简洁地回答病理学问题；优先依据教材内容，不要编造教材外信息。"
+      },
+      {
+        "role": "user",
+        "content": "请简述梗死灶的质地取决于的主要内容？"
+      },
+      {
+        "role": "assistant",
+        "content": "梗死灶的质地取决于梗死的新鲜程度（时间）和器官类型。实质器官（如心、脾、肾）的梗死为凝固性坏死，新鲜时因组织崩解、胶体渗透压升高而吸收水分，局部肿胀、质地较软；陈旧性梗死因水分减少而干燥、质地变硬。"
+      }
+    ],
+    "metadata": {
+      "id": "pathology_qa_0922",
+      "question_type": "教材问答",
+      "source": {
+        "source_id": "qa_corpus_0173",
+        "source_pdf": "05_病理学.pdf",
+        "chapter": "第三章 局部血液循环障碍",
+        "headings": [
+          "梗死器官或局部",
+          "梗死的形态特征及类型",
+          "梗死的形态特征",
+          "梗死灶的质地取决于"
+        ],
+        "page_start": 78,
+        "page_end": 78
+      },
+      "ai_assisted_answer_generation": true,
+      "ai_assisted_answer_model": "deepseek-reasoner"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "你是一名基于《病理学》第10版教材的医学学习助手。请准确、清晰、简洁地回答病理学问题；优先依据教材内容，不要编造教材外信息。"
+      },
+      {
+        "role": "user",
+        "content": "请简述化脓性炎的主要内容？"
+      },
+      {
+        "role": "assistant",
+        "content": "化脓性炎（suppurative inflammation）是以中性粒细胞渗出，并伴有不同程度的组织坏死和脓液形成为特点的急性炎症。多由化脓菌（如葡萄球菌、链球菌、脑膜炎双球菌、大肠埃希菌）感染所致，亦可由组织坏死继发感染引起。脓性渗出物称为脓液（pus），为浑浊的凝乳状液体，呈灰黄色或黄绿色。脓液中的中性粒细胞除极少数仍有吞噬能力外，大多数已发生变性和坏死，这些变性、坏死的中性粒细胞称为脓细胞。"
+      }
+    ],
+    "metadata": {
+      "id": "pathology_qa_0375",
+      "question_type": "教材问答",
+      "source": {
+        "source_id": "qa_corpus_0224",
+        "source_pdf": "05_病理学.pdf",
+        "chapter": "第四章 炎症",
+        "headings": [
+          "急性炎症",
+          "急性炎症的",
+          "化脓性炎"
+        ],
+        "page_start": 97,
+        "page_end": 98
+      },
+      "ai_assisted_answer_generation": true,
+      "ai_assisted_answer_model": "deepseek-reasoner"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "你是一名基于《病理学》第10版教材的医学学习助手。请准确、清晰、简洁地回答病理学问题；优先依据教材内容，不要编造教材外信息。"
+      },
+      {
+        "role": "user",
+        "content": "简述骨髓移植的本质及其面临的主要问题？"
+      },
+      {
+        "role": "assistant",
+        "content": "骨髓移植的本质是造血干细胞移植，通过输注正常造血干细胞以纠正受者造血系统及免疫系统的不可逆严重疾病，临床上已用于造血系统肿瘤、再生障碍性贫血、免疫缺陷病、遗传代谢性疾病及某些非造血系统肿瘤等的治疗。其面临的主要问题包括移植物抗宿主病（GVHD）和移植排斥反应，二者均为免疫介导的并发症，影响移植成功率和患者预后。"
+      }
+    ],
+    "metadata": {
+      "id": "pathology_qa_0545",
+      "question_type": "教材问答",
+      "source": {
+        "source_id": "qa_corpus_0281",
+        "source_pdf": "05_病理学.pdf",
+        "chapter": "第五章 免疫性疾病",
+        "headings": [
+          "器官和骨髓移植排斥反应",
+          "骨髓移植排斥反应骨髓移植本质"
+        ],
+        "page_start": 114,
+        "page_end": 114
+      },
+      "ai_assisted_answer_generation": true,
+      "ai_assisted_answer_model": "deepseek-reasoner"
+    }
+  }
+]

@@ -1,0 +1,5 @@
+{
+  "items": 1153,
+  "source": "qa_source_units.json",
+  "purpose": "Final cleaned corpus for generating pathology QA pairs."
+}

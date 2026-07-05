@@ -1,0 +1,22 @@
+{
+  "total": 1000,
+  "train": 800,
+  "val": 100,
+  "test": 100,
+  "duplicate_questions": 11,
+  "empty_or_short_answers": 26,
+  "pdf_residue_answers": 6,
+  "question_natural_false": 94,
+  "qa_match_false": 68,
+  "answer_clean_false": 4,
+  "medical_consistent_false": 1,
+  "avg_answer_chars": 149.8,
+  "question_type_counts": {
+    "临床病理联系": 72,
+    "概念解释": 64,
+    "教材问答": 563,
+    "病理变化描述": 207,
+    "机制分析": 65,
+    "鉴别比较": 29
+  }
+}

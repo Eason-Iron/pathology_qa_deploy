@@ -1,0 +1,676 @@
+[
+  {
+    "instruction": "病理学观察将肉眼确定的主要病理变化有哪些？",
+    "input": "",
+    "output": "病理学观察将肉眼确定为病变的组织取材后， 以福尔马林 （formalin， 甲醛溶液） 固定和石蜡包埋等手段制成组织切片， 经不同的方法染色后用光学显微镜观察。通过分析、 综合病变特点， 可作出疾病的病理学诊断。组织切片最常用的染色方法是苏木素 - 伊红（hematoxylin and eosin，HE） 染色。迄今， 这种传统的方法仍然是诊断和研究疾病最基本和最常用的方法。",
+    "question_type": "病理变化描述",
+    "source": {
+      "source_id": "qa_corpus_1116",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第十九章 病理学诊断与研究技术",
+      "headings": [
+        "大体、"
+      ],
+      "page_start": 390,
+      "page_end": 390
+    },
+    "id": "pathology_qa_0679",
+    "original_instruction": "病理学观察将肉眼确定的主要病理变化有哪些？",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only"
+  },
+  {
+    "instruction": "请根据病理学教材概括血管的再生血管广泛地分布的核心内容。",
+    "input": "",
+    "output": "送营养， 排泄废物， 以保持机体正常的新陈代谢和生命活动。在生理条件下， 人类的血管再生过程仅见于生长发育的胚胎组织、 排卵及黄体形成期的卵巢、 月经周期的子宫内膜及创伤愈合等一些特定器官组织， 并且受到严密调控， 即仅在短时间内发生血管再生，随后即被抑制而处于静止状态。在某些病理条件下， 如关节炎、 糖尿病性视网膜病变及恶性肿瘤的生长和转移等， 其血管再生呈一种持续无控制性的过程。这种无规则的血管生长促进了疾病的发生发展。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_0089",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第二章 损伤的修复",
+      "headings": [
+        "组织再生的机制和过程",
+        "血管的再生血管广泛地分布"
+      ],
+      "page_start": 54,
+      "page_end": 54
+    },
+    "id": "pathology_qa_0828",
+    "original_instruction": "请根据病理学教材概括血管的再生血管广泛地分布的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only"
+  },
+  {
+    "instruction": "请根据病理学教材概括适应在形态学上一般表现的核心内容。",
+    "input": "",
+    "output": "持续性刺激和各种有害因子而产生的非损伤性应答反应， 称为适应 （adaptation）。适应包括功能代谢和形态结构两方面， 其目的在于避免细胞和组织受损， 在一定程度上反映了机体的调整应答能力。适应在形态学上一般表现为萎缩、 肥大、 增生、 化生和老化， 涉及细胞数目、 细胞体积或细胞分化的改变。适应性反应的机制包括细胞特殊的受体功能上调或下调， 细胞或者合成新的蛋白质， 或由合成一种蛋白质向合成另一种蛋白质转换， 或合成某种原有蛋白质过多。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_0014",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第一章 细胞和组织的适应与损伤",
+      "headings": [
+        "适应细胞和"
+      ],
+      "page_start": 30,
+      "page_end": 30
+    },
+    "id": "pathology_qa_0949",
+    "original_instruction": "请根据病理学教材概括适应在形态学上一般表现的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only"
+  },
+  {
+    "instruction": "红色血栓的主要病理变化有哪些？",
+    "input": "",
+    "output": "主要见于静脉内， 当混合血栓逐渐增大并阻塞血管腔时， 血栓下游局部血流停止， 血液发生凝固， 成为延续性血栓的尾部。红色血栓 （redthrombus） 形成过程与血管外凝血过程相同。镜下见在纤维蛋白网眼内充满血细胞， 其细胞比例与正常血液相似， 绝大多数为红细胞和呈均匀分布的少量白细胞。肉眼观， 红色血栓呈暗红色， 新鲜时湿润， 有一定弹性， 与血管壁无粘连， 与死后血凝块相似。",
+    "question_type": "病理变化描述",
+    "source": {
+      "source_id": "qa_corpus_0153",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第三章 局部血液循环障碍",
+      "headings": [
+        "血栓形成",
+        "血栓形成的过程及血栓的形态",
+        "类型和形态血栓",
+        "红色血栓"
+      ],
+      "page_start": 73,
+      "page_end": 74
+    },
+    "id": "pathology_qa_0797",
+    "original_instruction": "红色血栓的主要病理变化有哪些？",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only"
+  },
+  {
+    "instruction": "请根据病理学教材概括主要的慢性炎症细胞单核巨噬细胞系统的激活的核心内容。",
+    "input": "",
+    "output": "性炎症的一个重要特征。单核巨噬细胞系统包括血液中的单核细胞和组织中的巨噬细胞， 后者弥散分布于结缔组织或器官中， 例如肝脏的库普弗细胞 （Kupffer cell）、脾脏和淋巴结的窦组织细胞、 肺泡的巨噬细胞、 中枢神经系统的小胶质细胞等。单核细胞在血液中的生命期仅为 1 天左右， 组织中的巨噬细胞的生命期则为几个月到几年。急性炎症 24～48 小时后， 单核细胞在黏附分子和趋化性细胞因子的作用下， 从血管中渗出并聚集到炎症灶， 转化为巨噬细胞。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_0233",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第四章 炎症",
+      "headings": [
+        "慢性炎症",
+        "一般慢性炎症的病理变化特点",
+        "主要的慢性炎症细胞单核巨噬细胞系统的激活"
+      ],
+      "page_start": 100,
+      "page_end": 100
+    },
+    "id": "pathology_qa_0937",
+    "original_instruction": "请根据病理学教材概括主要的慢性炎症细胞单核巨噬细胞系统的激活的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only"
+  },
+  {
+    "instruction": "简述病原生物侵入机体并播散的过程。？",
+    "input": "",
+    "output": "播散引起传染病的病原生物种类繁多， 包括病毒 （v i r u s）、 细菌 （b a c t e r i a）、 真菌 （f u n g i）、 螺旋体（spirochete）、 支原体 （mycoplasma）、 立克次体 （rickettsia）、 寄生虫 （parasite） 等。其中病毒和细菌是最常见的致病微生物。病原生物的侵入和传播是一个复杂的过程， 取决于病原生物的致病性和机体的防御状态。病原生物入侵的第一步是突破机体的天然防御屏障， 即皮肤或黏膜上皮， 进而沿组织间隙、 淋巴管、 血管和神经在宿主体内播散， 引起局部或全身反应。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_1030",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第十八章 传染病",
+      "headings": [
+        "传染病概述",
+        "病原生物侵入"
+      ],
+      "page_start": 365,
+      "page_end": 365
+    },
+    "id": "pathology_qa_0857",
+    "original_instruction": "请根据病理学教材概括病原生物侵入的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only"
+  },
+  {
+    "instruction": "请根据病理学教材概括炎症的意义炎症的核心内容。",
+    "input": "",
+    "output": "有如下积极作用 （炎性渗出物中的纤维蛋白交织成网， 可阻止病原微生物蔓延， 炎症性增生也可限制微生物扩散。②修复损伤组织： 当各种外源性和内源性损伤因子造成组织损伤时， 机体通过炎症反应清除坏死组织， 随后， 炎症局部的实质细胞和间质细胞在相应生长因子的作用下进行增生， 修复损伤组织， 恢复组织和器官的功能。③适应应激、 恢复稳态。②渗出引起的危害： 当炎症伴发的大量炎性渗出物累及重要器官时， 可以造成严重后果， 例如细菌性脑膜炎的脓性渗出物可以引起颅内压增高， 甚至形成脑疝而威胁患者生命；",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_0196",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第四章 炎症",
+      "headings": [
+        "炎症概述",
+        "炎症的局部表现、 全身反应及意义",
+        "炎症的意义炎症"
+      ],
+      "page_start": 87,
+      "page_end": 87
+    },
+    "id": "pathology_qa_0337",
+    "original_instruction": "请根据病理学教材概括炎症的意义炎症的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only"
+  },
+  {
+    "instruction": "{\"question\":\"慢性非特异性淋巴结炎不同病理改变的病因或？",
+    "input": "",
+    "output": "根据病因不同， 淋巴结的病理改变可表现为淋巴滤泡增生、 副皮质区增生和窦组织细胞增生等不同的形态学改变。（1） 淋巴滤泡增生： 常由刺激 B 淋巴细胞增生的免疫反应引起。在类风湿关节炎和人类免疫缺陷病毒 （humanimmunodeficiency virus，HIV） 感染的早期也有明显的淋巴滤泡增生。（2）副皮质区增生： 常见于病毒感染， 特别是传染性单核细胞增多症、 接种病毒性疫苗后， 以及药物引起的过敏反应等。",
+    "question_type": "机制分析",
+    "source": {
+      "source_id": "qa_corpus_0714",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第十二章 淋巴造血系统疾病",
+      "headings": [
+        "淋巴结的良性病变淋巴结",
+        "反应性淋巴结炎",
+        "慢性非特异性淋巴结炎",
+        "病理改变"
+      ],
+      "page_start": 250,
+      "page_end": 250
+    },
+    "id": "pathology_qa_0478",
+    "original_instruction": "病理改变的病因或发病机制是什么？",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only"
+  },
+  {
+    "instruction": "请解释排列不规则的腺体或腺样结构的基本含义。",
+    "input": "",
+    "output": "不规则地排列成多层， 核大小不一， 核分裂象多见 （乳头状结构为主的腺癌称为乳头状腺癌 （papillaryadenocarcinoma）；腺腔高度扩张呈囊状的腺癌称为囊腺癌 （cystadenocarcinoma）；伴乳头状生长的囊腺癌称为乳头状囊腺癌 （papillary cystadenocarcinoma）。分泌大量黏液的腺癌称为黏液癌 （mucinouscarcinoma）， 又称为胶样癌 （colloid carcinoma）。",
+    "question_type": "概念解释",
+    "source": {
+      "source_id": "qa_corpus_0320",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第六章 肿瘤",
+      "headings": [
+        "排列不规则的腺体或腺样结构， 细胞"
+      ],
+      "page_start": 129,
+      "page_end": 129
+    },
+    "id": "pathology_qa_0702",
+    "original_instruction": "请解释排列不规则的腺体或腺样结构的基本含义。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only"
+  },
+  {
+    "instruction": "实体器官移植排斥反应实体器官的病因或发病机制是什么？",
+    "input": "",
+    "output": "反应按形态变化及发病机制的不同分为超急性排斥反应、 急性排斥反应和慢性排斥反应三类。不同的组织或器官移植产生不同程度的超急性排斥反应， 肾、 心脏能引起强烈的超急性排斥反应， 但肝移植发生超急性排斥反应则属罕见。本节以肾移植中各类排斥反应的病理变化为例进行介绍。其他组织器官移植排斥反应的病理变化与肾脏类似。",
+    "question_type": "机制分析",
+    "source": {
+      "source_id": "qa_corpus_0276",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第五章 免疫性疾病",
+      "headings": [
+        "器官和骨髓移植排斥反应",
+        "实体器官移植排斥反应实体器官移植排斥"
+      ],
+      "page_start": 112,
+      "page_end": 112
+    },
+    "id": "pathology_qa_0616",
+    "original_instruction": "实体器官移植排斥反应实体器官的病因或发病机制是什么？",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only"
+  },
+  {
+    "instruction": "免疫缺陷或免疫抑制状态与淋巴瘤的发生有何关系？",
+    "input": "",
+    "output": "免疫功能低下是淋巴瘤的重要原因和发病条件。很多原发性免疫缺陷及获得性免疫功能障碍的患者容易发生淋巴瘤， 如共济失调毛细血管扩张症、 X 染色体连锁的淋巴组织增生症、 人类免疫缺陷病毒 （HIV） 感染者、 系统性红斑狼疮、 类风湿关节炎、 唾液腺干燥综合征、 慢性淋巴细胞性甲状腺炎及某些需要长期使用免疫抑制药物治疗的患者 （接受器官移植的患者） 等， 淋巴瘤的发病概率明显高于常人。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_0721",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第十二章 淋巴造血系统疾病",
+      "headings": [
+        "病因与发病机制",
+        "免疫缺陷或抑制淋巴瘤"
+      ],
+      "page_start": 252,
+      "page_end": 252
+    },
+    "id": "pathology_qa_0326",
+    "original_instruction": "请根据病理学教材概括免疫缺陷或抑制淋巴瘤的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only"
+  },
+  {
+    "instruction": "{\"question\":\"请解释心肌梗死的两种主要类型及其病理特点？",
+    "input": "",
+    "output": "病变分布常不限于某支冠状动脉的供血范围， 而是不规则地分布于左心室四周， 严重时病灶扩大融合累及整个心内膜下心肌，引起环状梗死 （circumferential infarction）。患者通常有冠状动脉三大支严重的动脉粥样硬化性狭窄， 当附加休克、 心动过速、 不适当的体力活动等诱因时可加重冠状动脉供血不足， 造成各支冠状动脉最末梢的心内膜下心肌缺血、 缺氧， 导致心内膜下心肌梗死。b. 透壁性心肌梗死 （transmural myocardial infarction）： 是典型心肌梗死的类型， 也称为区域性心肌梗死 （regional myocardial infarction）。心肌梗死的部位与闭塞的冠状动脉分支供血区一致， 病灶较大，最大直径在",
+    "question_type": "概念解释",
+    "source": {
+      "source_id": "qa_corpus_0454",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第九章 心血管系统疾病",
+      "headings": [
+        "动脉粥样硬化",
+        "病理变化",
+        "主要动脉的病理变化",
+        "5～1.5cm"
+      ],
+      "page_start": 171,
+      "page_end": 171
+    },
+    "id": "pathology_qa_0940",
+    "original_instruction": "请解释主要动脉的病理变化的基本含义。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only"
+  },
+  {
+    "instruction": "请根据病理学教材概括黏附缺陷白细胞黏附缺陷的核心内容。",
+    "input": "",
+    "output": "deficiency， LAD） 便是典型的例子。LAD-1型是指整合素 CD18 的 β2 缺陷， 导致白细胞黏附、 迁移、 吞噬和氧化激增反应障碍， 引起患者反复细菌感染和创伤愈合不良。LAD-2 型是指岩藻糖代谢障碍使唾液酸化 Lewis X 缺乏。LAD-2 型临床表现较 LAD-1 型轻， 也表现为反复细菌感染。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_0211",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第四章 炎症",
+      "headings": [
+        "急性炎症",
+        "急性炎症过程中的白细胞反应",
+        "白细胞功能缺陷任何影响白细胞黏附、 化学趋化",
+        "黏附缺陷白细胞黏附缺陷 （leukocyte a"
+      ],
+      "page_start": 94,
+      "page_end": 94
+    },
+    "id": "pathology_qa_0223",
+    "original_instruction": "请根据病理学教材概括黏附缺陷白细胞黏附缺陷的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only"
+  },
+  {
+    "instruction": "胶质瘤的分类、分型和鉴别要点有哪些？",
+    "input": "",
+    "output": "漫性胶质瘤 （a d u l t-type diffuse glioma）、儿童型弥漫性胶质瘤pendymal tumor）。成人型弥漫性胶质瘤和儿童型弥漫性胶质瘤往往呈弥漫浸润性生长， 局限性星形细胞胶质瘤和室管膜瘤则倾向于形成局限性肿块。遗传学特征研究显示， 胶质瘤是一组具有独特分子改变的肿瘤， 应结合形态学改变和分子特征进行分型。目前， IDH 作为分子标志物在确定脑胶质瘤的分型和个体化治疗及判断临床预后方面具有重要作用， 伴有 IDH 突变的胶质瘤预后较好。",
+    "question_type": "鉴别比较",
+    "source": {
+      "source_id": "qa_corpus_0980",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第十六章 神经系统疾病",
+      "headings": [
+        "神经系统",
+        "中枢神经系统",
+        "胶质瘤"
+      ],
+      "page_start": 344,
+      "page_end": 345
+    },
+    "id": "pathology_qa_0444",
+    "original_instruction": "请概括胶质瘤中需要注意的分类、分型或鉴别要点。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only"
+  },
+  {
+    "instruction": "IgA 肾病的主要病理变化有哪些？",
+    "input": "",
+    "output": "本病在全球范围内可能是最常见的肾炎类型。本病由 Berger 于 1968 年最先描述， 又称 Berger 病 （Berger disease）。IgA 肾病可为原发、 独立的疾病。过敏性紫癜、 肝脏和肠道疾病可引起继发性的 IgA 肾病。",
+    "question_type": "病理变化描述",
+    "source": {
+      "source_id": "qa_corpus_0795",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第十三章 泌尿系统疾病",
+      "headings": [
+        "肾小球",
+        "类型和病理特点",
+        "IgA 肾病"
+      ],
+      "page_start": 284,
+      "page_end": 285
+    },
+    "id": "pathology_qa_0534",
+    "original_instruction": "IgA 肾病的主要病理变化有哪些？",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only"
+  },
+  {
+    "instruction": "风湿病的纤维化期（硬化期）的病理特点是什么？",
+    "input": "",
+    "output": "风湿小体中的坏死组织逐渐被吸收， 风湿细胞逐渐具有成纤维细胞特征， 使风湿小体逐渐纤维化， 最后形成梭形小瘢痕。此期病变可持续 2～3 个月。上述整个病程为 4～6 个月。由于风湿病病变具有反复发作的性质， 在受累的器官和组织中常可见到新旧病变同时并存的现象。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_0478",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第九章 心血管系统疾病",
+      "headings": [
+        "风湿病",
+        "基本病理变化风湿病",
+        "纤维化期或硬化期（fibrous phase o"
+      ],
+      "page_start": 181,
+      "page_end": 181
+    },
+    "id": "pathology_qa_0170",
+    "original_instruction": "请根据病理学教材概括纤维化期或硬化期的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only"
+  },
+  {
+    "instruction": "简述免疫缺陷病的定义及其分类。？",
+    "input": "",
+    "output": "是免疫系统中任何成分缺失或功能不全导致免疫功能障碍所引起的疾病。可分为： ①原发性免疫缺陷病： 又称先天性免疫缺陷病， 是由单基因突变导致免疫细胞数量异常或功能缺陷， 引起感染、 过敏、 炎症及肿瘤易感等免疫相关的疾病， 多发生于婴幼儿；②继发性免疫缺陷病： 又称获得性免疫缺陷病， 可发生于任何年龄， 多由严重感染 （尤其是直接侵犯免疫系统的感染）、 应用免疫抑制剂、 内分泌紊乱或其他慢性消耗性疾病等原因引起。免疫缺陷病的临床表现因其免疫缺陷性质不同而异， 可分为体液免疫缺陷病和细胞免疫缺陷病。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_0262",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第五章 免疫性疾病",
+      "headings": [
+        "免疫缺陷病"
+      ],
+      "page_start": 108,
+      "page_end": 108
+    },
+    "id": "pathology_qa_0146",
+    "original_instruction": "请根据病理学教材概括免疫缺陷病的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only"
+  },
+  {
+    "instruction": "请根据病理学教材概括吸烟与其他的核心内容。",
+    "input": "",
+    "output": "消化性溃疡的发生也可能与吸烟有关；吸烟导致女性骨质疏松症加重和绝经期提前， 可能与吸烟减少雌二醇合成有关；妊娠期女性吸烟会影响到胎儿发育， 吸烟母亲发生胎盘早剥、 前置胎盘、 子宫出血和羊膜早破的危险也增加。与吸烟有关的肿瘤还包括唇癌、 舌癌、 口腔癌、 喉癌、 食管癌和膀胱癌等。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_0392",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第七章 环境和营养性疾病",
+      "headings": [
+        "个人暴露—成瘾及药物毒性相关",
+        "吸烟与其他"
+      ],
+      "page_start": 153,
+      "page_end": 153
+    },
+    "id": "pathology_qa_0226",
+    "original_instruction": "请根据病理学教材概括吸烟与其他的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only"
+  },
+  {
+    "instruction": "试述卵巢原发性肿瘤的组织学分类。？",
+    "input": "",
+    "output": "肿瘤卵巢原发肿瘤种类繁多， 结构复杂， 依照其组织发生主要分三大类： ①上皮性肿瘤： 包括浆液性肿瘤、 黏液性肿瘤、 子宫内膜样肿瘤、 透明细胞肿瘤、 移行细胞肿瘤、 浆黏液性肿瘤和未分化癌；②生殖细胞肿瘤： 包括畸胎瘤、 无性细胞瘤、 胚胎性癌、 卵黄囊瘤及绒毛膜癌；③性索间质肿瘤： 包括粒层细胞瘤、 卵泡膜细胞瘤和支持- 间质细胞瘤。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_0843",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第十四章 生殖系统和乳腺疾病",
+      "headings": [],
+      "page_start": 302,
+      "page_end": 302
+    },
+    "id": "pathology_qa_0535",
+    "original_instruction": "请根据病理学教材概括第十四章生殖系统和乳腺疾病的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only"
+  },
+  {
+    "instruction": "请根据病理学教材概括生物性的核心内容。",
+    "input": "",
+    "output": "由生物病原体引起的炎症又称感染 （infection）。病毒可通过在细胞内复制而导致感染细胞坏死。细菌及其释放的内毒素和外毒素以及分泌的某些酶可激发炎症。某些病原体例如寄生虫和结核分枝杆菌， 通过其抗原性诱发免疫反应而损伤组织。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_0189",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第四章 炎症",
+      "headings": [
+        "炎症概述",
+        "炎症的原",
+        "生物性"
+      ],
+      "page_start": 84,
+      "page_end": 84
+    },
+    "id": "pathology_qa_0782",
+    "original_instruction": "请根据病理学教材概括生物性的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only"
+  },
+  {
+    "instruction": "请根据病理学教材概括急性肾盂肾炎的核心内容。",
+    "input": "",
+    "output": "是肾盂、 肾间质和肾小管的化脓性炎症，主要由细菌感染引起， 偶可由真菌或病毒等引起。【病理变化】 上行性感染引起的病变可为单侧性， 也可为双侧性。下行性感染的病变则多为双侧性。肉眼观肾脏体积增大， 表面充血， 有散在、 稍隆起的黄白色小脓肿， 周围见紫红色充血带。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_0804",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第十三章 泌尿系统疾病",
+      "headings": [
+        "肾小管间质性肾炎",
+        "肾盂肾炎",
+        "急性肾盂肾炎"
+      ],
+      "page_start": 288,
+      "page_end": 288
+    },
+    "id": "pathology_qa_0403",
+    "original_instruction": "请根据病理学教材概括急性肾盂肾炎的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only"
+  },
+  {
+    "instruction": "请根据病理学教材概括结核性脑膜炎以儿童的核心内容。",
+    "input": "",
+    "output": "主要是由结核分枝杆菌经血道播散所致。在儿童往往是肺原发复合征血行播散的结果， 故常为全身粟粒性结核病的一部分。在成人， 除肺结核病外， 骨关节结核和泌尿生殖系统结核病常是血源播散的根源。部分病例也可由脑实质内的结核球液化溃破， 大量结核分枝杆菌进入蛛网膜下腔所致。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_1061",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第十八章 传染病",
+      "headings": [
+        "结核病",
+        "肺外结核病",
+        "结核性脑膜炎以儿童"
+      ],
+      "page_start": 374,
+      "page_end": 374
+    },
+    "id": "pathology_qa_0139",
+    "original_instruction": "请根据病理学教材概括结核性脑膜炎以儿童的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only"
+  },
+  {
+    "instruction": "{\"question\":\"组织细胞性？",
+    "input": "",
+    "output": "组织学表现为淋巴结被膜下和副皮质区不规则的片状或灶性坏死， 可见明显的核碎片， 中性粒细胞稀少或缺如；在坏死灶及周边可有形态多样的巨噬细胞和前体浆细胞样树突细胞活跃增生 （可见较多 T 淋巴细胞等。这种形态学表现很容易被误诊为淋巴瘤。而在病变周围区域， 淋巴结的结构和细胞形态基本正常。",
+    "question_type": "病理变化描述",
+    "source": {
+      "source_id": "qa_corpus_0718",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第十二章 淋巴造血系统疾病",
+      "headings": [
+        "淋巴结的良性病变淋巴结",
+        "特异性淋巴结炎除了非特异性淋巴结炎，",
+        "组织细胞性"
+      ],
+      "page_start": 251,
+      "page_end": 251
+    },
+    "id": "pathology_qa_0053",
+    "original_instruction": "组织细胞性的主要病理变化有哪些？",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only"
+  },
+  {
+    "instruction": "简述慢性炎症的定义及其可能的来源。？",
+    "input": "",
+    "output": "慢性炎症是指持续数月甚至数年的炎症， 其中， 连绵不断的炎症反应、 组织损伤和修复反应相伴发生。慢性炎症多由急性炎症迁延而来；也可隐匿发生而无急性炎症过程；或者在急性炎症反复发作的间期存在。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_0231",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第四章 炎症",
+      "headings": [
+        "慢性炎症"
+      ],
+      "page_start": 99,
+      "page_end": 99
+    },
+    "id": "pathology_qa_0993",
+    "original_instruction": "请根据病理学教材概括慢性炎症的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only"
+  },
+  {
+    "instruction": "请根据病理学教材概括编码基的核心内容。",
+    "input": "",
+    "output": "因拷贝数扩增（amplification）、缺失（deletion）和易位（translocation）这些改变可导致蛋白质的功能异常地增强或丧失。在多数情况下， 生殖细胞的基因结构改变累及相邻的染色体而非单个基因， 如 22q 缺失综合征。一些恶性肿瘤细胞常出现基因扩增、 缺失或易位。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_0414",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第八章 遗传性疾病和儿童疾病",
+      "headings": [
+        "遗传性",
+        "与遗传性",
+        "蛋白质编码基",
+        "编码基"
+      ],
+      "page_start": 158,
+      "page_end": 158
+    },
+    "id": "pathology_qa_0455",
+    "original_instruction": "请根据病理学教材概括编码基的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only"
+  },
+  {
+    "instruction": "请根据病理学教材概括肾细胞癌的核心内容。",
+    "input": "",
+    "output": "又称肾癌。多发生于 40 岁以后， 男性发病多于女性， 是肾脏最常见的恶性肿瘤。病因至今未明确。流行病学调查显示， 吸烟是肾细胞癌最重要的危险因素， 吸烟者肾细胞癌的发生率是非吸烟者的两倍；",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_0810",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第十三章 泌尿系统疾病",
+      "headings": [
+        "肾和膀胱",
+        "肾细胞癌"
+      ],
+      "page_start": 290,
+      "page_end": 291
+    },
+    "id": "pathology_qa_0114",
+    "original_instruction": "请根据病理学教材概括肾细胞癌的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only"
+  },
+  {
+    "instruction": "请概括卵巢无性细胞瘤的核心特点。？",
+    "input": "",
+    "output": "是由无特异性分化的原始生殖细胞组成的恶性肿瘤， 同一肿瘤发生在睾丸则称为精原细胞瘤 （seminoma）。大多数患者的年龄为 10 ～30 岁。无性细胞瘤是最常见的恶性生殖细胞肿瘤， 占所有卵巢恶性肿瘤的 1 %。精原细胞瘤亦是睾丸最常见的肿瘤。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_0854",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第十四章 生殖系统和乳腺疾病",
+      "headings": [
+        "卵巢生殖细胞",
+        "无性细胞瘤卵巢无性细胞瘤 （dysgermi"
+      ],
+      "page_start": 306,
+      "page_end": 306
+    },
+    "id": "pathology_qa_0075",
+    "original_instruction": "请根据病理学教材概括无性细胞瘤卵巢无性细胞瘤的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only"
+  },
+  {
+    "instruction": "请根据病理学教材概括0%）的核心内容。",
+    "input": "",
+    "output": "%）， 以及胃癌、 结肠癌、 肾癌和绒毛膜癌等。白血病时脑膜或脑实质也常可发生白血病细胞灶性浸润。颅内转移瘤绝大部分是外周肿瘤经血行转移的结果。少数邻近部位的肿瘤可直接蔓延至颅内， 如鼻咽癌、 眶内肿瘤等， 不属于转移瘤。",
+    "question_type": "教材问答",
+    "source": {
+      "source_id": "qa_corpus_0993",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第十六章 神经系统疾病",
+      "headings": [
+        "神经系统",
+        "转移性",
+        "0%）、 黑色素瘤 （占脑转移瘤的 10.5"
+      ],
+      "page_start": 350,
+      "page_end": 350
+    },
+    "id": "pathology_qa_0659",
+    "original_instruction": "请根据病理学教材概括0%）的核心内容。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only"
+  },
+  {
+    "instruction": "请解释原因不明肝硬化的基本含义。？",
+    "input": "",
+    "output": "源性肝硬化 （cryptogenic cirrhosis）， 在西方国家约占肝硬化的 10%～15%。必须指出， “血吸虫性肝硬化” “淤血性肝硬化” 和 “胆汁性肝硬化” 均以肝内纤维组织增生、 广泛纤维条索分割原有肝小叶为主要改变， 而无明显的肝细胞再生和肝小叶结构的改建， 虽习惯被称为“肝硬化”， 事实上用 “肝纤维化” 更恰当。",
+    "question_type": "概念解释",
+    "source": {
+      "source_id": "qa_corpus_0669",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第十一章 消化系统疾病",
+      "headings": [
+        "肝硬化",
+        "病因许",
+        "原因不明肝硬化的发病原"
+      ],
+      "page_start": 234,
+      "page_end": 234
+    },
+    "id": "pathology_qa_0835",
+    "original_instruction": "请解释原因不明肝硬化的发病原的基本含义。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only"
+  },
+  {
+    "instruction": "什么是肿瘤的异型性？",
+    "input": "",
+    "output": "织有不同程度的差异， 称为肿瘤的异型性 （atypia）。（1） 肿瘤的结构异型性： 肿瘤细胞形成的组织结构， 在空间排列方式上与相应正常组织的差异，称为肿瘤的结构异型性 （architectural atypia）。异型性是肿瘤组织和细胞因分化障碍而呈现不成熟性的表现， 是区别良、 恶性肿瘤的重要指标。当肿瘤细胞呈显著异型性， 失去分化状态， 称为肿瘤的间变 （anaplasia）。",
+    "question_type": "概念解释",
+    "source": {
+      "source_id": "qa_corpus_0293",
+      "source_pdf": "05_病理学.pdf",
+      "chapter": "第六章 肿瘤",
+      "headings": [
+        "肿瘤的形态和结构",
+        "肿瘤的",
+        "肿瘤的异型性"
+      ],
+      "page_start": 117,
+      "page_end": 118
+    },
+    "id": "pathology_qa_0187",
+    "original_instruction": "请解释肿瘤的异型性的基本含义。",
+    "refined_by": "deepseek-reasoner",
+    "refined_provider": "deepseek",
+    "refined_task": "question_only"
+  }
+]

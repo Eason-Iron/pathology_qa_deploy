@@ -1,0 +1,10 @@
+{
+  "pdf": "data_raw\\05_病理学.pdf",
+  "page_count_total": 418,
+  "processed_page_start": 26,
+  "processed_page_end": 403,
+  "processed_pages": 378,
+  "chapters": 20,
+  "chunks": 557,
+  "total_clean_chars": 504831
+}
